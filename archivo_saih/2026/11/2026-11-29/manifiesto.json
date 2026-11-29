@@ -1,9 +1,20 @@
 {
- "ejecucion_utc": "2026-11-29T08:30:02.886219+00:00",
+ "ejecucion_utc": "2026-11-29T13:00:01.946076+00:00",
  "primera_ejecucion_utc": "2026-11-29T08:30:02.886219+00:00",
  "pasadas": [
   {
    "utc": "2026-11-29T08:30:02.886219+00:00",
+   "confederacion": [
+    "duero",
+    "ebro",
+    "mino_sil"
+   ],
+   "ok": 5,
+   "vacio": 0,
+   "fallo": 2
+  },
+  {
+   "utc": "2026-11-29T13:00:01.946076+00:00",
    "confederacion": [
     "duero",
     "ebro",
@@ -25,7 +36,7 @@
   "saih_duero_situacion_embalses": {
    "estado": "FALLO",
    "detalle": "HTTP 404",
-   "de_pasada_utc": "2026-11-29T08:30:02.886219+00:00"
+   "de_pasada_utc": "2026-11-29T13:00:01.946076+00:00"
   },
   "saih_duero_tiempo_real_risr": {
    "estado": "FALLO",
@@ -33,39 +44,39 @@
    "reintento": {
     "primer_intento": "HTTP 404"
    },
-   "de_pasada_utc": "2026-11-29T08:30:02.886219+00:00"
+   "de_pasada_utc": "2026-11-29T13:00:01.946076+00:00"
   },
   "saih_ebro_aforos_cuenca": {
    "estado": "OK",
-   "bytes": 87697,
-   "comprimido": 7696,
+   "bytes": 87680,
+   "comprimido": 7602,
    "elementos": 5,
-   "segundos": 0.82,
-   "de_pasada_utc": "2026-11-29T08:30:02.886219+00:00"
+   "segundos": 0.78,
+   "de_pasada_utc": "2026-11-29T13:00:01.946076+00:00"
   },
   "saih_ebro_volumenes_embalsados": {
    "estado": "OK",
-   "bytes": 91508,
-   "comprimido": 9835,
+   "bytes": 91548,
+   "comprimido": 9860,
    "elementos": 2,
-   "segundos": 0.77,
-   "de_pasada_utc": "2026-11-29T08:30:02.886219+00:00"
+   "segundos": 0.83,
+   "de_pasada_utc": "2026-11-29T13:00:01.946076+00:00"
   },
   "saih_mino_sil_resumen_niveles": {
    "estado": "OK",
-   "bytes": 87266,
-   "comprimido": 8892,
+   "bytes": 87231,
+   "comprimido": 8915,
    "elementos": 78,
-   "segundos": 0.99,
-   "de_pasada_utc": "2026-11-29T08:30:02.886219+00:00"
+   "segundos": 0.95,
+   "de_pasada_utc": "2026-11-29T13:00:01.946076+00:00"
   },
   "saih_mino_sil_situacion_embalses": {
    "estado": "OK",
-   "bytes": 53097,
-   "comprimido": 7747,
+   "bytes": 53096,
+   "comprimido": 7751,
    "elementos": 34,
-   "segundos": 0.95,
-   "de_pasada_utc": "2026-11-29T08:30:02.886219+00:00"
+   "segundos": 0.91,
+   "de_pasada_utc": "2026-11-29T13:00:01.946076+00:00"
   },
   "saih_ebro_qcent": {
    "estado": "OK",
@@ -76,8 +87,8 @@
    "senales": 6,
    "desde": "14/11/2026",
    "hasta": "29/11/2026",
-   "segundos": 7.7,
-   "de_pasada_utc": "2026-11-29T08:30:02.886219+00:00"
+   "segundos": 7.76,
+   "de_pasada_utc": "2026-11-29T13:00:01.946076+00:00"
   }
  }
 }
