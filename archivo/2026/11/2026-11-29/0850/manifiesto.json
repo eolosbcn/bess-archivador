@@ -1,0 +1,193 @@
+{
+  "fuentes": {
+    "esios_600_precio_spot": {
+      "estado": "OK",
+      "detalle": "2026-11-20 a 2026-11-29",
+      "filas": 864,
+      "values_updated_at": "2026-11-28T14:57:37.000+01:00",
+      "hash": "3e2ddc16ab68cb69"
+    },
+    "esios_602_energia_casada_diario": {
+      "estado": "OK",
+      "detalle": "2026-11-20 a 2026-11-29",
+      "filas": 855,
+      "values_updated_at": "2026-11-28T14:56:31.000+01:00",
+      "hash": "cd905056ae1bf6eb"
+    },
+    "esios_541_prev_eolica": {
+      "estado": "OK",
+      "detalle": "2026-11-20 a 2026-12-08",
+      "filas": 1728,
+      "values_updated_at": "2026-11-29T08:39:44.000+01:00",
+      "hash": "db4f4cefcb042a44"
+    },
+    "esios_542_prev_solar_fv": {
+      "estado": "OK",
+      "detalle": "2026-11-20 a 2026-12-08",
+      "filas": 1728,
+      "values_updated_at": "2026-11-29T08:41:10.000+01:00",
+      "hash": "31d6b1bfc63d34c9"
+    },
+    "esios_543_prev_solar_termica": {
+      "estado": "OK",
+      "detalle": "2026-11-20 a 2026-12-08",
+      "filas": 1728,
+      "values_updated_at": "2026-11-29T08:41:10.000+01:00",
+      "hash": "ea1a6fbe43f05776"
+    },
+    "esios_catalogo": {
+      "estado": "OK",
+      "detalle": "[ligero] 142 a archivar (prevision: 123/123 · capacidad: omitido · programa: omitido)",
+      "filas": null,
+      "modo": "ligero",
+      "por_grupo": {
+        "prevision": {
+          "encontrados": 123,
+          "archivados": 123
+        },
+        "capacidad": {
+          "encontrados": null,
+          "archivados": 0,
+          "omitido": true
+        },
+        "programa": {
+          "encontrados": null,
+          "archivados": 0,
+          "omitido": true
+        }
+      },
+      "total_archivados": 142
+    },
+    "esios_catalogo_fichero": {
+      "estado": "OK",
+      "detalle": "1608 indicadores en archivo/catalogo.csv · sin cambios, no se reescribe",
+      "filas": null,
+      "total": 1608,
+      "altas": 0,
+      "cambios": 0,
+      "reescrito": false
+    },
+    "esios_seguimiento_programas": {
+      "estado": "OK",
+      "detalle": "19 indicadores (19 con datos), 23280 filas acumuladas · P48 FV hasta 2026-11-29T20:45 (publicado 2026-11-29T08:42:48)",
+      "filas": 19
+    },
+    "esios_previsiones": {
+      "estado": "OK",
+      "detalle": "114 con datos, 26 vacíos, 2 fallidos (150 KB, 107s)",
+      "filas": 26008,
+      "indicadores_ok": 114,
+      "indicadores_vacios": 26,
+      "indicadores_fallidos": 2,
+      "kb_comprimido": 150.3,
+      "segundos": 107,
+      "cortado_en": null,
+      "fraccion_presupuesto": 0.064,
+      "pedidos": 142
+    },
+    "entsoe_A65_prev_demanda_es": {
+      "estado": "OK",
+      "detalle": "hasta 2026-11-30 22:45:00+00:00",
+      "filas": 956,
+      "hash": "d34b371df04f9920"
+    },
+    "entsoe_A69_prev_renovable_es": {
+      "estado": "OK",
+      "detalle": "hasta 2026-11-29 22:45:00+00:00",
+      "filas": 1720,
+      "hash": "a8a4166d17936977"
+    },
+    "entsoe_A44_precio_francia": {
+      "estado": "OK",
+      "detalle": "hasta 2026-11-29 22:45:00+00:00",
+      "filas": 768,
+      "hash": "b3c08cf275eaa953"
+    },
+    "entsoe_A44_precio_es": {
+      "estado": "OK",
+      "detalle": "hasta 2026-11-29 22:45:00+00:00",
+      "filas": 864,
+      "hash": "f849c66f84579835"
+    },
+    "entsoe_A72_reserva_hidraulica": {
+      "estado": "OK",
+      "detalle": "última lectura 2026-11-15 22:00:00+00:00",
+      "filas": 5
+    },
+    "aemet_prediccion_diaria": {
+      "estado": "OK",
+      "detalle": "8 de 8 ciudades, hasta 2026-12-05",
+      "filas": 56,
+      "elaborado": [
+        "2026-11-29T07:05:10"
+      ],
+      "ciudades": [
+        "a_coruna",
+        "barcelona",
+        "bilbao",
+        "madrid",
+        "mataro",
+        "sevilla",
+        "valencia",
+        "zaragoza"
+      ],
+      "franja_critica": false,
+      "ciudades_caidas": [],
+      "reintento_diferido": "no hizo falta"
+    },
+    "aemet_prediccion_horaria": {
+      "estado": "OK",
+      "detalle": "8 ciudades, 384 horas, hasta 2026-12-01",
+      "filas": 384,
+      "elaborado": [
+        "2026-11-29T07:05:10"
+      ]
+    },
+    "aemet_prediccion_periodos": {
+      "estado": "OK",
+      "detalle": "7 variables por tramos",
+      "filas": 1112
+    },
+    "aemet_radiacion_observada": {
+      "estado": "OMITIDA",
+      "detalle": "la última buena fue hace 15.0 h (mínimo 20 h: una vez al día)",
+      "filas": null
+    },
+    "aemet_climatologico_diario": {
+      "estado": "OMITIDA",
+      "detalle": "la última buena fue hace 3.0 h (mínimo 20 h: una vez al día)",
+      "filas": null
+    },
+    "mibgas_gdaes": {
+      "estado": "OK",
+      "detalle": "hasta 2026-11-28",
+      "filas": 45
+    },
+    "mibgas_curva": {
+      "estado": "OK",
+      "detalle": "30 productos, hasta 2026-11-28",
+      "filas": 334
+    },
+    "sendeco2_eua": {
+      "estado": "OK",
+      "detalle": "EUA 84.46 EUR/t, cierre del 2026-11-27",
+      "filas": 1
+    }
+  },
+  "version": "v3.19",
+  "ejecucion_madrid": "2026-11-29T08:50:58+01:00",
+  "ejecucion_utc": "2026-11-29T07:50:58+00:00",
+  "fecha": "2026-11-29",
+  "dia_objetivo": "2026-11-30",
+  "disparo": "workflow_dispatch",
+  "run_id": "46239821546",
+  "modo": "ligero",
+  "resumen": {
+    "ok": 20,
+    "vacio": 0,
+    "fallo": 0,
+    "omitida": 2,
+    "parcial": 0,
+    "kb_total": 346.4
+  }
+}
