@@ -2074,6 +2074,7 @@ id,grupo,nombre,descripcion,termino,visto
 2563,prevision,Previsión diaria de la demanda eléctrica peninsular en el mercado,"<p>Es la previsión de consumo que Red Eléctrica elabora teniendo en cuenta los valores de consumo registrados en periodos precedentes similares, así como otros factores con influencia en el consumo eléctrico como la laboralidad, la climatología y la actividad económica.</p>
 <p><strong>Importante:</strong> Esta curva no incluye la estimación del consumo alimentado por las instalaciones de autoconsumo.</p>
 <p><strong>Publicación:</strong> diariamente se actualiza la previsión del día D hasta D+7. Valores cuarto horarios.</p>",previsión,2026-11-30
+2564,prevision,Precio de generación en enlace Península-Ceuta - Sin enlace CC,<p>Es la capacidad disponible en el enlace HVDC Península-Ceuta para la programación del intercambio de energía a través del enlace entre el sistema eléctrico peninsular y ceuta.</p><p><b>Publicación:</b> diariamente sobre las 10:30 para el día D+1 y actualización durante el día D si existe un cambio en la previsión.</p>,previsión,2026-11-30
 2583,programa,Precio de producto del combustible gasóleo automoción 10 ppm para despacho de los TNP,<p>Precio de producto del combustible gasóleo automoción 10 ppm.</p><p><b>Publicación:</b> mensualmente con los datos del mes M.</p>,D+1,2026-11-30
 10001,capacidad,Potencia disponible de generación total horizonte horario,"<p>Calculada como el sumatorio de las potencias disponibles de generaci&oacute;n convencional de horizonte horario.</p>
 
