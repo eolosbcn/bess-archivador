@@ -1,5 +1,5 @@
 {
-  "ruta": "archivo/2026/12/2026-12-01/1450",
+  "ruta": "archivo/2026/12/2026-12-01/1751",
   "fuentes": {
     "esios_600_precio_spot": {
       "estado": "OK",
@@ -19,22 +19,22 @@
       "estado": "OK",
       "detalle": "2026-11-22 a 2026-12-10",
       "filas": 1728,
-      "values_updated_at": "2026-12-01T14:39:33.000+01:00",
-      "hash": "ff3d67615e3e7277"
+      "values_updated_at": "2026-12-01T17:39:58.000+01:00",
+      "hash": "360c8a2d5fb05733"
     },
     "esios_542_prev_solar_fv": {
       "estado": "OK",
       "detalle": "2026-11-22 a 2026-12-10",
       "filas": 1728,
-      "values_updated_at": "2026-12-01T14:41:15.000+01:00",
-      "hash": "a01e270fcea9ecb5"
+      "values_updated_at": "2026-12-01T17:41:13.000+01:00",
+      "hash": "0f928a5fe6e5def1"
     },
     "esios_543_prev_solar_termica": {
       "estado": "OK",
       "detalle": "2026-11-22 a 2026-12-10",
       "filas": 1728,
-      "values_updated_at": "2026-12-01T14:41:16.000+01:00",
-      "hash": "2d8cf5efa4bd5508"
+      "values_updated_at": "2026-12-01T17:41:13.000+01:00",
+      "hash": "bf9161c3afa9ee98"
     },
     "esios_catalogo": {
       "estado": "OK",
@@ -70,17 +70,17 @@
     },
     "esios_seguimiento_programas": {
       "estado": "OK",
-      "detalle": "19 indicadores (19 con datos), 23697 filas acumuladas · P48 FV hasta 2026-12-01T22:45 (publicado 2026-12-01T14:33:44)",
+      "detalle": "19 indicadores (19 con datos), 23716 filas acumuladas · P48 FV hasta 2026-12-01T22:45 (publicado 2026-12-01T16:13:13)",
       "filas": 19
     },
     "esios_previsiones": {
       "estado": "OK",
-      "detalle": "117 con datos, 24 vacíos, 2 fallidos (162 KB, 106s)",
-      "filas": 27660,
-      "indicadores_ok": 117,
-      "indicadores_vacios": 24,
+      "detalle": "119 con datos, 22 vacíos, 2 fallidos (174 KB, 106s)",
+      "filas": 29663,
+      "indicadores_ok": 119,
+      "indicadores_vacios": 22,
       "indicadores_fallidos": 2,
-      "kb_comprimido": 161.5,
+      "kb_comprimido": 174.5,
       "segundos": 106,
       "cortado_en": null,
       "fraccion_presupuesto": 0.063,
@@ -90,7 +90,7 @@
       "estado": "OK",
       "detalle": "hasta 2026-12-02 22:45:00+00:00",
       "filas": 956,
-      "hash": "533e2abebaf0e29b"
+      "hash": "a7c10f1f0dd16dbb"
     },
     "entsoe_A69_prev_renovable_es": {
       "estado": "OK",
@@ -120,7 +120,9 @@
       "detalle": "8 de 8 ciudades, hasta 2026-12-07",
       "filas": 56,
       "elaborado": [
-        "2026-12-01T13:01:09"
+        "2026-12-01T16:13:08",
+        "2026-12-01T16:31:09",
+        "2026-12-01T16:39:09"
       ],
       "ciudades": [
         "a_coruna",
@@ -141,7 +143,10 @@
       "detalle": "8 ciudades, 384 horas, hasta 2026-12-03",
       "filas": 384,
       "elaborado": [
-        "2026-12-01T13:01:09"
+        "2026-12-01T15:35:08",
+        "2026-12-01T16:09:08",
+        "2026-12-01T16:31:09",
+        "2026-12-01T16:39:09"
       ]
     },
     "aemet_prediccion_periodos": {
@@ -151,12 +156,12 @@
     },
     "aemet_radiacion_observada": {
       "estado": "OMITIDA",
-      "detalle": "la última buena fue hace 6.0 h (mínimo 20 h: una vez al día)",
+      "detalle": "la última buena fue hace 9.0 h (mínimo 20 h: una vez al día)",
       "filas": null
     },
     "aemet_climatologico_diario": {
       "estado": "OMITIDA",
-      "detalle": "la última buena fue hace 15.0 h (mínimo 20 h: una vez al día)",
+      "detalle": "la última buena fue hace 18.0 h (mínimo 20 h: una vez al día)",
       "filas": null
     },
     "mibgas_gdaes": {
@@ -176,12 +181,12 @@
     }
   },
   "version": "v3.19",
-  "ejecucion_madrid": "2026-12-01T14:50:54+01:00",
-  "ejecucion_utc": "2026-12-01T13:50:54+00:00",
+  "ejecucion_madrid": "2026-12-01T17:51:05+01:00",
+  "ejecucion_utc": "2026-12-01T16:51:05+00:00",
   "fecha": "2026-12-01",
   "dia_objetivo": "2026-12-02",
   "disparo": "workflow_dispatch",
-  "run_id": "46660643420",
+  "run_id": "46696035616",
   "modo": "ligero",
   "resumen": {
     "ok": 20,
@@ -189,6 +194,6 @@
     "fallo": 0,
     "omitida": 2,
     "parcial": 0,
-    "kb_total": 370.7
+    "kb_total": 383.7
   }
 }
