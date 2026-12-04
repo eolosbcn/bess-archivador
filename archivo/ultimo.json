@@ -1,5 +1,5 @@
 {
-  "ruta": "archivo/2026/12/2026-12-04/1751",
+  "ruta": "archivo/2026/12/2026-12-04/2051",
   "fuentes": {
     "esios_600_precio_spot": {
       "estado": "OK",
@@ -19,22 +19,22 @@
       "estado": "OK",
       "detalle": "2026-11-25 a 2026-12-13",
       "filas": 1728,
-      "values_updated_at": "2026-12-04T17:39:59.000+01:00",
-      "hash": "92d1c15f8507edb9"
+      "values_updated_at": "2026-12-04T20:39:33.000+01:00",
+      "hash": "56c1604f6cf95664"
     },
     "esios_542_prev_solar_fv": {
       "estado": "OK",
       "detalle": "2026-11-25 a 2026-12-13",
       "filas": 1728,
-      "values_updated_at": "2026-12-04T17:41:06.000+01:00",
-      "hash": "26c8a2438d4d1015"
+      "values_updated_at": "2026-12-04T20:41:10.000+01:00",
+      "hash": "364292775870cff3"
     },
     "esios_543_prev_solar_termica": {
       "estado": "OK",
       "detalle": "2026-11-25 a 2026-12-13",
       "filas": 1728,
-      "values_updated_at": "2026-12-04T17:41:04.000+01:00",
-      "hash": "63de5eee1aac5c0a"
+      "values_updated_at": "2026-12-04T20:41:07.000+01:00",
+      "hash": "ad3e202a713bcf85"
     },
     "esios_catalogo": {
       "estado": "OK",
@@ -70,33 +70,33 @@
     },
     "esios_seguimiento_programas": {
       "estado": "OK",
-      "detalle": "19 indicadores (19 con datos), 24256 filas acumuladas · P48 FV hasta 2026-12-04T23:45 (publicado 2026-12-04T16:06:54)",
+      "detalle": "19 indicadores (19 con datos), 24275 filas acumuladas · P48 FV hasta 2026-12-04T23:15 (publicado 2026-12-04T20:24:13)",
       "filas": 19
     },
     "esios_previsiones": {
       "estado": "OK",
-      "detalle": "118 con datos, 23 vacíos, 2 fallidos (174 KB, 107s)",
-      "filas": 29606,
+      "detalle": "118 con datos, 23 vacíos, 2 fallidos (176 KB, 118s)",
+      "filas": 29922,
       "indicadores_ok": 118,
       "indicadores_vacios": 23,
       "indicadores_fallidos": 2,
-      "kb_comprimido": 173.7,
-      "segundos": 107,
+      "kb_comprimido": 175.8,
+      "segundos": 118,
       "cortado_en": null,
-      "fraccion_presupuesto": 0.064,
+      "fraccion_presupuesto": 0.07,
       "pedidos": 143
     },
     "entsoe_A65_prev_demanda_es": {
       "estado": "OK",
       "detalle": "hasta 2026-12-05 22:45:00+00:00",
       "filas": 956,
-      "hash": "67fce1f0a3ba57eb"
+      "hash": "9ece762e84c105f8"
     },
     "entsoe_A69_prev_renovable_es": {
       "estado": "OK",
-      "detalle": "hasta 2026-12-04 22:45:00+00:00",
-      "filas": 1720,
-      "hash": "1946be2c5d66610e"
+      "detalle": "hasta 2026-12-05 22:45:00+00:00",
+      "filas": 1912,
+      "hash": "63054fac8b93d7dd"
     },
     "entsoe_A44_precio_francia": {
       "estado": "OK",
@@ -120,8 +120,7 @@
       "detalle": "8 de 8 ciudades, hasta 2026-12-10",
       "filas": 56,
       "elaborado": [
-        "2026-12-04T16:29:08",
-        "2026-12-04T16:33:09"
+        "2026-12-04T19:03:11"
       ],
       "ciudades": [
         "a_coruna",
@@ -142,8 +141,7 @@
       "detalle": "8 ciudades, 384 horas, hasta 2026-12-06",
       "filas": 384,
       "elaborado": [
-        "2026-12-04T16:29:08",
-        "2026-12-04T16:33:09"
+        "2026-12-04T19:03:11"
       ]
     },
     "aemet_prediccion_periodos": {
@@ -152,13 +150,26 @@
       "filas": 1112
     },
     "aemet_radiacion_observada": {
-      "estado": "OMITIDA",
-      "detalle": "la última buena fue hace 18.0 h (mínimo 20 h: una vez al día)",
-      "filas": null
+      "estado": "OK",
+      "detalle": "35 estaciones · dato del 2026-12-03 · publicado con 1 día(s) de retraso · 19195 bytes en claro",
+      "filas": 35,
+      "version": "observacion",
+      "fecha_dato": "2026-12-03",
+      "fecha_captura": "2026-12-04",
+      "retraso_dias": 1,
+      "magnitudes": [
+        "DF",
+        "DT",
+        "GL",
+        "IR",
+        "UVB"
+      ],
+      "codificacion": "utf-8",
+      "bytes_en_claro": 19195
     },
     "aemet_climatologico_diario": {
       "estado": "OMITIDA",
-      "detalle": "la última buena fue hace 6.0 h (mínimo 20 h: una vez al día)",
+      "detalle": "la última buena fue hace 9.0 h (mínimo 20 h: una vez al día)",
       "filas": null
     },
     "mibgas_gdaes": {
@@ -169,7 +180,7 @@
     "mibgas_curva": {
       "estado": "OK",
       "detalle": "32 productos, hasta 2026-12-04",
-      "filas": 381
+      "filas": 392
     },
     "sendeco2_eua": {
       "estado": "OK",
@@ -178,19 +189,19 @@
     }
   },
   "version": "v3.19",
-  "ejecucion_madrid": "2026-12-04T17:51:02+01:00",
-  "ejecucion_utc": "2026-12-04T16:51:02+00:00",
+  "ejecucion_madrid": "2026-12-04T20:51:04+01:00",
+  "ejecucion_utc": "2026-12-04T19:51:04+00:00",
   "fecha": "2026-12-04",
   "dia_objetivo": "2026-12-05",
   "disparo": "workflow_dispatch",
-  "run_id": "47380444208",
+  "run_id": "47412445853",
   "modo": "ligero",
   "resumen": {
-    "ok": 20,
+    "ok": 21,
     "vacio": 0,
     "fallo": 0,
-    "omitida": 2,
+    "omitida": 1,
     "parcial": 0,
-    "kb_total": 383.0
+    "kb_total": 390.2
   }
 }
