@@ -74,6 +74,37 @@ ciego, que es justo lo que Xevi pidió evitar.
 
 HISTORIAL
 =========
+v1.07  4-dic-2026. **El Duero, en su API nueva, y el Miño-Sil, con la raíz
+    nueva de la FNMT.** Las dos fuentes de cada uno fallaban: el Duero desde el
+    27-nov a las 14:00 (HTTP 404) y el Miño-Sil desde el 30-nov a las 14:00
+    (`SSLError`).
+
+    · **El Duero se mudó a `https://sirca.chduero.es`**, una aplicación nueva
+      con API JSON: `sircaduero.es` redirige allí, y `/situacion-embalses` y
+      `/datos-tiempo-real/risr` ya no existen. Se conservan los dos nombres de
+      siempre (el centinela, el reintento y el registro siguen igual):
+      `situacion_embalses` → `/api/reservoir-status` (la situación diaria por
+      sistema, a las 8:00) y `tiempo_real_risr` → `/api/gauges` (los aforos en
+      tiempo real: nivel, caudal y alerta, lo que era el `datosEA` del risr).
+      Y entra `embalses_tiempo_real` → `/api/reservoirs` (volumen, % y caudal
+      de salida, lo que era el `datosEM`). ⚠️ Los pluviómetros (`datosPL`) se
+      pierden: la API nueva no los da en lista. Medido el 4-dic a las 12:30:
+      13,3 KB y 9 sistemas; 56,5 KB y 187 aforos; 11,3 KB y 36 embalses.
+    · **Un JSON también puede llevar `marca`**: hasta ahora bastaba con que se
+      pudiera leer, y un error servido con 200 en JSON —`{"message": "Cannot
+      GET …", "statusCode": 404}`, que es lo que devuelve la API nueva— pasaba
+      por bueno.
+    · **El Miño-Sil cambió de certificado el 19-nov**, y el nuevo cuelga de la
+      jerarquía nueva de la FNMT: `AC SERVIDORES SEGUROS TIPO2 G2R` bajo `AC
+      RAIZ FNMT-RCM SERVIDORES SEGUROS G2R`, que no está en `certifi`. La raíz
+      va FIJADA en este fichero (`RAIZ_FNMT_G2R`) y se comprueba su sha256
+      antes de añadirla al paquete. Esa huella se cotejó el 4-dic por tres
+      caminos: el servidor del Miño-Sil, la descarga de la FNMT y el almacén de
+      raíces de Windows. **No se baja en cada pasada**: una raíz bajada por
+      `http` sin comprobar sería aceptar lo que mande cualquiera en medio.
+
+    Predicción: `Casandra\Info Claude\prediccion_puerta_saih_captura_v1_07.md`.
+
 v1.06  1-nov-2026. **El risr del Duero espera 120 s y, si aun así falla, se
     reintenta UNA vez al final de la pasada**, después de las demás fuentes.
     La tabla de embalses sigue en 60 s y el resto, en 15 s.
@@ -276,6 +307,7 @@ import argparse
 import csv
 import datetime as dt
 import gzip
+import hashlib
 import zipfile
 import io
 import json
@@ -295,6 +327,47 @@ CARPETA = "archivo_saih"
 # (extensión AIA), no de una búsqueda: si la FNMT lo rota, el certificado nuevo
 # apuntará al nuevo y esto lo seguirá.
 URL_INTERMEDIO = "http://www.cert.fnmt.es/certs/ACCOMP.crt"
+
+# v1.07 · La raíz NUEVA de la FNMT para servidores (G2R, de dic-2025 a dic-2040),
+# de la que cuelga el certificado del Miño-Sil desde el 19-nov-2026. No está en
+# `certifi`. Va FIJADA aquí y con su sha256 (del DER), cotejado el 4-dic-2026 por
+# tres caminos: el propio servidor, http://www.cert.fnmt.es/certs/
+# ACRAIZSERVIDORESSEGUROSFNMTG2R.crt y el almacén de raíces de Windows (sha1
+# 1987948DAB7D62009E2D6BBED883DC3AF56799E8). Si alguien la cambia, no entra.
+SHA256_RAIZ_FNMT_G2R = "fc23ddfb7aa505d605b2f492fa1587e3738a074a17c0cf06fadfc725650fa42a"
+RAIZ_FNMT_G2R = """-----BEGIN CERTIFICATE-----
+MIIFlTCCA32gAwIBAgIUKg4cpNS2hPioWgPAf0hBdOZpz0AwDQYJKoZIhvcNAQEM
+BQAwUjELMAkGA1UEBhMCRVMxETAPBgNVBAoMCEZOTVQtUkNNMTAwLgYDVQQDDCdB
+QyBSQUlaIEZOTVQtUkNNIFNFUlZJRE9SRVMgU0VHVVJPUyBHMlIwHhcNMjUxMjE2
+MTAzNDIwWhcNNDAxMjEyMTAzNDE5WjBSMQswCQYDVQQGEwJFUzERMA8GA1UECgwI
+Rk5NVC1SQ00xMDAuBgNVBAMMJ0FDIFJBSVogRk5NVC1SQ00gU0VSVklET1JFUyBT
+RUdVUk9TIEcyUjCCAiIwDQYJKoZIhvcNAQEBBQADggIPADCCAgoCggIBALQ5a+qw
+hJLRhbQIUIwPLu/7VIlvnpwiQdmDtH+x6dYHfGFJq53a8p5U6upv8qCFPjKdeIf5
+FdCGlZb6ZQGn+OG2lG1t2hNUipNIAqfYWdqJzDGIkSDnCgubEsR85/CSB10E9bZB
+3FkQJpYgqEsfIz84C0DQNYToJz7qdObLPUrp/BUZvFa/L0wnsx2/RirDmau83zlS
+6MYdQTZQDbmsy/0pi+sV8Cu+GYfYcr2DALC111t9RIZoQ59evDzcJsa4S/y5t3qE
+gMZs9UzNoGiix2fR/N0QP02cuUiW8DVLcNueqG/ow949OxGwSkJc7dkaZDTeezRB
+yG/02e/MBhrfgUodp9aoGxO/sbtpr6Ptvp+FC5SwnTJtqAtxZl2LUPhNyN9eCebl
+rJ12rrLI7mzpwPTM9UiJa9pYOfegeXieDwoHufFHR2Hg3RQm/lo75BSvaman89NT
+va5tS1bx2Rwed2CEKoT8WrWETGBGKupbAp+c9eE7z39Kx7MkooNqX2TbC5k3OIkc
+bbeBu7WByP7OSpM1bz4fuj2JgDsmyMtw4J4pD8+w0k65j+Pmpz82+tbxuoEWw5MP
+FRQquMjQ+5b63zlguLtdy+2U4uEhGap0v0UOm9ZIS1tTKGc2vJU4NHBM5nF91AUA
+wifsxQu2JUBkO9R6FFmL261K+jpLZETs2dpRAgMBAAGjYzBhMA8GA1UdEwEB/wQF
+MAMBAf8wHwYDVR0jBBgwFoAUI4JUVDBhTKBOgbmDiPLKBfYZuJswHQYDVR0OBBYE
+FCOCVFQwYUygToG5g4jyygX2GbibMA4GA1UdDwEB/wQEAwIBBjANBgkqhkiG9w0B
+AQwFAAOCAgEABImYw67waq5tDwafixQWg2GqO4C1n+M1iEn+UTzmt3BmLojZAgFW
+J/0mvcTJcCJEo2+d1NtsTRj2DL1eOfRx0JjiM0a2xEPex+iHNJnmY3KrFo0p5Ilq
+AAONNvDbjrZblz7jiO6DaQl1RpX6bjxobPzGM3og0r0TQPkM2KcOnjkfaxsF54sz
+Rdm+aqs4mPlVSj09tt1Lv/LwuCboY47Sgza/w6qc/Pm0V5w6cLmG6INiBZv462Yq
+/zV2ghkF/w4jg4Eny/euSGnyjLxzMjbYT6tF9/4hVW+Y72US04J8/F4rqa1bMw64
+usT+i9M1cFU3suPAX/8lDG2xUplzIoNuFrJqx+LgIXA+CkpMTHLanp+7YelZBnB2
+1pEi86THFrJdvttbi7DQdHgJLBjAVGadYdSWc17M3YOXQNWb802aLVBPLEts5Ypl
+b+s1bzdN7KPutkzByXMQPbgdZvv26ZbPYEIz1Zq11dXElF+k1tR50f3d/SAfQU2c
+hgM/F8Io4fsYQ+mz2hPIgwVt5c5mjq4mrPsyQ9bMBzZd7JlnOlR1DOSCrVBvdDd7
+so3XBVp/blKClLGY7PlFsn6FjFUOyWBHkCRGn3zj8adZdAHhgTQJeFUTFojXKGXq
+b9LCPP72TbTYzAGD9iSfRE4hFklQsFu9GDmLWpsu6OOK5w0NIS3odxc=
+-----END CERTIFICATE-----
+"""
 
 # ⚠️ Ritmo. La base de conocimiento documenta un cortafuegos anti-robots en
 # e·sios (295 peticiones en 30 s = 403 durante 20 minutos). No se sabe si el
@@ -323,7 +396,7 @@ ESPERA_S = 3.0
 # estaba escrita a mano dentro del manifiesto, o sea en dos sitios que podían
 # descuadrarse — y el mismo 12-sep-2026 se comprobó que al archivador le había
 # pasado exactamente eso durante tres días.
-VERSION = "v1.06"
+VERSION = "v1.07"
 
 # ⚠️ `QCENT` va aparte de este diccionario A PROPÓSITO: no es una URL, son tres
 # llamadas encadenadas con parámetros de fecha (ver `capturar_qcent`). Meterlo
@@ -354,36 +427,36 @@ CONFEDERACIONES = {
     # sirve el certificado de `sircaduero.es` y da `SSLError` (ver el historial).
     "duero": {
         "peso": 30.35,
-        "base": "https://sircaduero.es",
+        # ⚠️ v1.07: `sirca.chduero.es`, una aplicación nueva con API JSON. Desde
+        # el 27-nov-2026 `sircaduero.es` redirige aquí y sus páginas viejas dan
+        # HTTP 404. Los nombres de siempre se conservan: el centinela, el
+        # reintento y el registro los conocen.
+        "base": "https://sirca.chduero.es",
         "endpoints": {
-            # ⚠️ v1.05: también 60 s. El 25-oct-2026 tardó 18,0 s.
+            # La situación diaria por sistema y provincia, a las 8:00: volumen
+            # actual y el del año anterior. 13,3 KB el 4-dic-2026.
             "situacion_embalses": {
-                "ruta": "/situacion-embalses",
-                "formato": "html",
-                "marca": "Volumen embalsado",
+                "ruta": "/api/reservoir-status",
+                "formato": "json",
+                "marca": '"systemProvinces"',
                 "timeout": 60},
-            # ✅ D39, 12-sep-2026: TODA la cuenca en una petición. El dato no
-            # está en el HTML sino dentro del JavaScript —`datosEA` aforos con
-            # caudal en m3/s, `datosEM` embalses, `datosPL` pluviómetros con
-            # precipitación observada—, 290 estaciones medidas ese día.
-            #
-            # ⚠️ La marca es la DEFINICIÓN de la variable, no la palabra
-            # «caudal»: «Caudal:» aparece en las etiquetas del panel lateral
-            # aunque no venga ni un dato, así que validaría una página vacía.
-            # Y `contar` existe porque aquí `<tr>` no mide nada: la página
-            # tiene 9 tablas y 32 celdas.
-            # ⚠️ v1.04: con 60 s de espera y no con los 15 del resto. Desde la
-            # mudanza a `sircaduero.es` tarda más de 15 s en EMPEZAR a contestar:
-            # el 24-oct-2026, `ReadTimeout` a los 15 s y, repetida, 33,9 s.
-            # ⚠️ v1.06: 120 s y un reintento al final de la pasada (`reintento`,
-            # ver `reintentar`): con 60 s falló 6 de 23 pasadas.
+            # Los aforos en tiempo real: nivel, caudal (m³/s) y alerta, lo que
+            # era el `datosEA` del risr viejo. 187 estaciones el 4-dic-2026.
+            # ⚠️ Se queda con los 120 s y el reintento de la v1.06: es la que
+            # más ha fallado en este servidor.
             "tiempo_real_risr": {
-                "ruta": "/datos-tiempo-real/risr",
-                "formato": "html",
-                "marca": "var datosEA = new Array(",
-                "contar": "station: '",
+                "ruta": "/api/gauges",
+                "formato": "json",
+                "marca": '"flow"',
                 "timeout": 120,
                 "reintento": True},
+            # v1.07 · Los embalses en tiempo real: volumen, % y caudal de
+            # salida, lo que era el `datosEM`. 36 embalses el 4-dic-2026.
+            "embalses_tiempo_real": {
+                "ruta": "/api/reservoirs",
+                "formato": "json",
+                "marca": '"volumePercent"',
+                "timeout": 60},
         },
     },
     # ⚠️ El Miño-Sil corre «WEBSAIH ws 2022», un producto de terceros, y da
@@ -432,8 +505,19 @@ CONFEDERACIONES = {
 # ============================================================================
 # EL CERTIFICADO
 # ============================================================================
+def raiz_g2r_comprobada(pem=None):
+    """El PEM de la raíz G2R de la FNMT si su sha256 es el fijado; si no, None (v1.07)."""
+    pem = RAIZ_FNMT_G2R if pem is None else pem
+    try:
+        der = ssl.PEM_cert_to_DER_cert(pem.strip() + "\n")
+    except Exception:
+        return None
+    return pem if hashlib.sha256(der).hexdigest() == SHA256_RAIZ_FNMT_G2R else None
+
+
 def paquete_de_ca(destino=None):
-    """certifi + el intermedio de la FNMT, en un fichero temporal.
+    """certifi + el intermedio de la FNMT + la raíz G2R de la FNMT (v1.07), en un
+    fichero temporal.
 
     ⚠️ Devuelve la ruta del paquete, o None si no se pudo montar. Quien reciba
     None **no debe seguir con `verify=False`**: debe fallar y decirlo. Apagar
@@ -469,6 +553,14 @@ def paquete_de_ca(destino=None):
             f.write(g.read())
         f.write("\n")
         f.write(pem)
+        # v1.07 · la raíz G2R, solo si su huella cuadra. Sin ella el Miño-Sil
+        # dará `SSLError` y se verá en su ficha; el resto sigue igual.
+        g2r = raiz_g2r_comprobada()
+        if g2r:
+            f.write("\n")
+            f.write(g2r.strip() + "\n")
+        else:
+            print("  ⚠️ la raíz G2R de la FNMT no cuadra con su sha256: no entra")
     return destino
 
 
@@ -549,6 +641,16 @@ def capturar(confederacion, ca, carpeta, solo=None):
                 time.sleep(ESPERA_S)
                 continue
             elementos = len(datos) if isinstance(datos, (list, dict)) else None
+            # ⚠️ v1.07 · un JSON que declara `marca` la exige, como el HTML: un
+            # error servido con 200 en JSON también se lee bien.
+            marca = spec.get("marca")
+            if marca and marca.encode("utf-8") not in cuerpo:
+                fichas[clave] = {"estado": "FALLO",
+                                 "detalle": "falta la marca %r" % marca}
+                print("    %-40s ❌ falta la marca %r (%d bytes)"
+                      % (clave, marca, len(cuerpo)))
+                time.sleep(ESPERA_S)
+                continue
         else:
             marca = spec["marca"]
             if marca.encode("utf-8") not in cuerpo:
@@ -927,10 +1029,9 @@ def autotest():
     comprobar(all("marca" in e for c in CONFEDERACIONES.values()
                   for e in c["endpoints"].values() if e["formato"] == "html"),
               "⚠️ todo endpoint HTML declara su marca: un 200 no valida nada")
-    comprobar(CONFEDERACIONES["duero"]["endpoints"]["tiempo_real_risr"]
-              .get("contar") is not None,
-              "⚠️ el visor del Duero declara QUÉ contar: ahí `<tr>` no mide "
-              "nada (9 tablas, 32 celdas, 290 estaciones en el JavaScript)")
+    comprobar(all("marca" in e for e in CONFEDERACIONES["duero"]["endpoints"].values()),
+              "⚠️ v1.07 · los tres JSON del Duero declaran su marca: su API da "
+              "los errores con 200 y en JSON")
     comprobar(DIAS_QCENT >= 2,
               "QCENT pide un RANGO: es la única fuente que recupera huecos")
 
@@ -938,9 +1039,16 @@ def autotest():
     comprobar(all(c["base"].startswith("https://")
                   for c in CONFEDERACIONES.values()),
               "⚠️ toda base es HTTPS, no solo la del Ebro")
-    comprobar(CONFEDERACIONES["duero"]["base"] == "https://sircaduero.es",
-              "⚠️ v1.04 · el Duero va a `sircaduero.es`: `www.saihduero.es` "
-              "sirve desde el 22-oct-2026 un certificado de otro nombre")
+    comprobar(CONFEDERACIONES["duero"]["base"] == "https://sirca.chduero.es",
+              "⚠️ v1.07 · el Duero va a `sirca.chduero.es`: desde el 27-nov-2026 "
+              "`sircaduero.es` redirige allí y sus páginas viejas dan 404")
+    comprobar([(n, e["ruta"], e["formato"]) for n, e in
+               sorted(CONFEDERACIONES["duero"]["endpoints"].items())]
+              == [("embalses_tiempo_real", "/api/reservoirs", "json"),
+                  ("situacion_embalses", "/api/reservoir-status", "json"),
+                  ("tiempo_real_risr", "/api/gauges", "json")],
+              "v1.07 · el Duero, en su API JSON, con los nombres de siempre y "
+              "los embalses en tiempo real")
     # ⚠️ Se mira el paquete que de verdad se usa, sin red: certifi es su base.
     # Let's Encrypt (YE1 → Root YE → ISRG Root X2 → X1) solo verifica si las
     # raíces ISRG están ahí; si un certifi viejo no las trajera, el Duero
@@ -960,10 +1068,48 @@ def autotest():
               "23 pasadas")
     comprobar(sorted((k, n, e["timeout"]) for k, c in CONFEDERACIONES.items()
                      for n, e in c["endpoints"].items() if "timeout" in e)
-              == [("duero", "situacion_embalses", 60),
+              == [("duero", "embalses_tiempo_real", 60),
+                  ("duero", "situacion_embalses", 60),
                   ("duero", "tiempo_real_risr", 120)],
-              "v1.06 · solo el Duero tiene espera propia, 60 s la tabla y 120 "
-              "s el risr: el Ebro y el Miño-Sil siguen en 15 s")
+              "v1.07 · solo el Duero tiene espera propia (60 s, y 120 s el "
+              "risr): el Ebro y el Miño-Sil siguen en 15 s")
+
+    # --- v1.07 · la raíz G2R de la FNMT y la marca del JSON, sin red ------
+    comprobar(raiz_g2r_comprobada() is not None,
+              "⚠️ v1.07 · la raíz G2R fijada cuadra con su sha256 (fc23ddfb…)")
+    alterada = RAIZ_FNMT_G2R.replace("MIIF", "MIIE", 1)
+    comprobar(raiz_g2r_comprobada(alterada) is None,
+              "v1.07 · una raíz alterada NO entra en el paquete")
+    comprobar(raiz_g2r_comprobada("no es un certificado") is None,
+              "v1.07 · algo que no es un certificado tampoco")
+
+    class _Resp(object):
+        def __init__(self, cuerpo, codigo=200):
+            self.content = cuerpo
+            self.status_code = codigo
+
+    def _prueba_json(cuerpo):
+        import types
+        falso_requests = types.SimpleNamespace(get=lambda *a, **k: _Resp(cuerpo))
+        viejo = sys.modules.get("requests")
+        sys.modules["requests"] = falso_requests
+        global ESPERA_S
+        espera, ESPERA_S = ESPERA_S, 0
+        try:
+            d = tempfile.mkdtemp()
+            return capturar("duero", None, d, solo="situacion_embalses")
+        finally:
+            ESPERA_S = espera
+            if viejo is not None:
+                sys.modules["requests"] = viejo
+            else:
+                sys.modules.pop("requests", None)
+    f_err = _prueba_json(b'{"message":"Cannot GET /x","error":"Not Found","statusCode":404}')
+    comprobar(f_err.get("saih_duero_situacion_embalses", {}).get("estado") == "FALLO",
+              "⚠️ v1.07 · un JSON de error servido con 200 sale FALLO por su marca")
+    f_ok = _prueba_json(b'{"date":"2026-12-04","time":"8:00","systemProvinces":[{"province":"x"}]}')
+    comprobar(f_ok.get("saih_duero_situacion_embalses", {}).get("estado") == "OK",
+              "v1.07 · y uno con su marca sale OK")
 
     # --- v1.06 · el reintento al final de la pasada, sin red --------------
     comprobar([(k, n) for k, c in sorted(CONFEDERACIONES.items())
