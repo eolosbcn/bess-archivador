@@ -1,5 +1,5 @@
 {
-  "ruta": "archivo/2026/12/2026-12-06/1750",
+  "ruta": "archivo/2026/12/2026-12-06/2050",
   "fuentes": {
     "esios_600_precio_spot": {
       "estado": "OK",
@@ -19,22 +19,22 @@
       "estado": "OK",
       "detalle": "2026-11-27 a 2026-12-15",
       "filas": 1728,
-      "values_updated_at": "2026-12-06T17:39:53.000+01:00",
-      "hash": "3d9b4ee5f6ea1913"
+      "values_updated_at": "2026-12-06T20:39:40.000+01:00",
+      "hash": "7e3fead80102f147"
     },
     "esios_542_prev_solar_fv": {
       "estado": "OK",
       "detalle": "2026-11-27 a 2026-12-15",
       "filas": 1728,
-      "values_updated_at": "2026-12-06T17:41:09.000+01:00",
-      "hash": "128d314f980a45f7"
+      "values_updated_at": "2026-12-06T20:41:02.000+01:00",
+      "hash": "7489c34a386a2d22"
     },
     "esios_543_prev_solar_termica": {
       "estado": "OK",
       "detalle": "2026-11-27 a 2026-12-15",
       "filas": 1728,
-      "values_updated_at": "2026-12-06T17:41:07.000+01:00",
-      "hash": "8ec0c67c7f28321d"
+      "values_updated_at": "2026-12-06T20:40:59.000+01:00",
+      "hash": "f52d95459c8d9bf6"
     },
     "esios_catalogo": {
       "estado": "OK",
@@ -70,33 +70,33 @@
     },
     "esios_seguimiento_programas": {
       "estado": "OK",
-      "detalle": "19 indicadores (19 con datos), 24616 filas acumuladas · P48 FV hasta 2026-12-06T22:45 (publicado 2026-12-06T16:06:02)",
+      "detalle": "19 indicadores (19 con datos), 24635 filas acumuladas · P48 FV hasta 2026-12-06T22:45 (publicado 2026-12-06T20:27:16)",
       "filas": 19
     },
     "esios_previsiones": {
       "estado": "OK",
-      "detalle": "115 con datos, 26 vacíos, 2 fallidos (169 KB, 99s)",
-      "filas": 29133,
+      "detalle": "115 con datos, 26 vacíos, 2 fallidos (170 KB, 120s)",
+      "filas": 29450,
       "indicadores_ok": 115,
       "indicadores_vacios": 26,
       "indicadores_fallidos": 2,
-      "kb_comprimido": 168.7,
-      "segundos": 99,
+      "kb_comprimido": 170.2,
+      "segundos": 120,
       "cortado_en": null,
-      "fraccion_presupuesto": 0.059,
+      "fraccion_presupuesto": 0.071,
       "pedidos": 143
     },
     "entsoe_A65_prev_demanda_es": {
       "estado": "OK",
       "detalle": "hasta 2026-12-07 22:45:00+00:00",
       "filas": 956,
-      "hash": "30fd368f2e16f1e4"
+      "hash": "e9747836dc510eef"
     },
     "entsoe_A69_prev_renovable_es": {
       "estado": "OK",
-      "detalle": "hasta 2026-12-06 22:45:00+00:00",
-      "filas": 1720,
-      "hash": "309db58580d322a6"
+      "detalle": "hasta 2026-12-07 22:45:00+00:00",
+      "filas": 1912,
+      "hash": "de1abc545b42f082"
     },
     "entsoe_A44_precio_francia": {
       "estado": "OK",
@@ -120,7 +120,7 @@
       "detalle": "8 de 8 ciudades, hasta 2026-12-12",
       "filas": 56,
       "elaborado": [
-        "2026-12-06T15:23:08"
+        "2026-12-06T19:03:09"
       ],
       "ciudades": [
         "a_coruna",
@@ -141,7 +141,7 @@
       "detalle": "8 ciudades, 384 horas, hasta 2026-12-08",
       "filas": 384,
       "elaborado": [
-        "2026-12-06T15:23:08"
+        "2026-12-06T19:03:09"
       ]
     },
     "aemet_prediccion_periodos": {
@@ -151,12 +151,12 @@
     },
     "aemet_radiacion_observada": {
       "estado": "OMITIDA",
-      "detalle": "la última buena fue hace 3.0 h (mínimo 20 h: una vez al día)",
+      "detalle": "la última buena fue hace 6.0 h (mínimo 20 h: una vez al día)",
       "filas": null
     },
     "aemet_climatologico_diario": {
       "estado": "OMITIDA",
-      "detalle": "la última buena fue hace 12.0 h (mínimo 20 h: una vez al día)",
+      "detalle": "la última buena fue hace 15.0 h (mínimo 20 h: una vez al día)",
       "filas": null
     },
     "mibgas_gdaes": {
@@ -176,12 +176,12 @@
     }
   },
   "version": "v3.19",
-  "ejecucion_madrid": "2026-12-06T17:50:58+01:00",
-  "ejecucion_utc": "2026-12-06T16:50:58+00:00",
+  "ejecucion_madrid": "2026-12-06T20:50:59+01:00",
+  "ejecucion_utc": "2026-12-06T19:50:59+00:00",
   "fecha": "2026-12-06",
   "dia_objetivo": "2026-12-07",
   "disparo": "workflow_dispatch",
-  "run_id": "47675473361",
+  "run_id": "47693888407",
   "modo": "ligero",
   "resumen": {
     "ok": 20,
@@ -189,6 +189,6 @@
     "fallo": 0,
     "omitida": 2,
     "parcial": 0,
-    "kb_total": 377.4
+    "kb_total": 379.5
   }
 }
