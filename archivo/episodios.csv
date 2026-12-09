@@ -88,10 +88,10 @@ aemet_prediccion_periodos,2026-09-12-2127,2026-09-12-2127,1
 aemet_prediccion_diaria,2026-09-23-1151,2026-09-23-1151,1
 aemet_prediccion_horaria,2026-09-23-1151,2026-09-23-1151,1
 aemet_prediccion_periodos,2026-09-23-1151,2026-09-23-1151,1
-esios_capacidad_instalada,2026-10-11-1450,2026-10-24-2351,95
-aemet_climatologico_diario,2026-10-11-1750,2026-12-08-1751,434
-aemet_radiacion_observada,2026-10-11-1750,2026-12-08-1751,433
-esios_capacidad_instalada,2026-10-25-0851,2026-12-08-1751,346
+aemet_climatologico_diario,2026-10-12-2050,2026-12-09-2051,434
+aemet_radiacion_observada,2026-10-12-2050,2026-12-09-2051,434
+esios_capacidad_instalada,2026-10-12-2050,2026-10-24-2351,86
+esios_capacidad_instalada,2026-10-25-0851,2026-12-09-2051,355
 aemet_prediccion_diaria,2026-11-04-2050,2026-11-04-2050,1
 aemet_prediccion_horaria,2026-11-04-2050,2026-11-04-2050,1
 aemet_prediccion_periodos,2026-11-04-2050,2026-11-04-2050,1
@@ -201,3 +201,7 @@ aemet_prediccion_periodos,2026-12-07-1101,2026-12-07-1101,1
 aemet_prediccion_diaria,2026-12-08-1101,2026-12-08-1101,1
 aemet_prediccion_horaria,2026-12-08-1101,2026-12-08-1101,1
 aemet_prediccion_periodos,2026-12-08-1101,2026-12-08-1101,1
+aemet_prediccion_diaria,2026-12-09-1101,2026-12-09-1101,1
+aemet_prediccion_horaria,2026-12-09-1101,2026-12-09-1101,1
+aemet_prediccion_periodos,2026-12-09-1101,2026-12-09-1101,1
+entsoe_A69_prev_renovable_es,2026-12-09-1751,2026-12-09-1751,1
