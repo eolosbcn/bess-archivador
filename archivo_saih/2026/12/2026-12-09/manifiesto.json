@@ -1,0 +1,94 @@
+{
+ "ejecucion_utc": "2026-12-09T08:30:02.206149+00:00",
+ "primera_ejecucion_utc": "2026-12-09T08:30:02.206149+00:00",
+ "pasadas": [
+  {
+   "utc": "2026-12-09T08:30:02.206149+00:00",
+   "confederacion": [
+    "duero",
+    "ebro",
+    "mino_sil"
+   ],
+   "ok": 8,
+   "vacio": 0,
+   "fallo": 0
+  }
+ ],
+ "confederacion": [
+  "duero",
+  "ebro",
+  "mino_sil"
+ ],
+ "peso_cubierto": 77.71,
+ "version": "v1.07",
+ "fuentes": {
+  "saih_duero_embalses_tiempo_real": {
+   "estado": "OK",
+   "bytes": 11314,
+   "comprimido": 1720,
+   "elementos": 36,
+   "segundos": 0.69,
+   "de_pasada_utc": "2026-12-09T08:30:02.206149+00:00"
+  },
+  "saih_duero_situacion_embalses": {
+   "estado": "OK",
+   "bytes": 13283,
+   "comprimido": 1834,
+   "elementos": 5,
+   "segundos": 0.47,
+   "de_pasada_utc": "2026-12-09T08:30:02.206149+00:00"
+  },
+  "saih_duero_tiempo_real_risr": {
+   "estado": "OK",
+   "bytes": 56515,
+   "comprimido": 9722,
+   "elementos": 187,
+   "segundos": 0.55,
+   "de_pasada_utc": "2026-12-09T08:30:02.206149+00:00"
+  },
+  "saih_ebro_aforos_cuenca": {
+   "estado": "OK",
+   "bytes": 86552,
+   "comprimido": 7610,
+   "elementos": 5,
+   "segundos": 0.79,
+   "de_pasada_utc": "2026-12-09T08:30:02.206149+00:00"
+  },
+  "saih_ebro_volumenes_embalsados": {
+   "estado": "OK",
+   "bytes": 91513,
+   "comprimido": 9872,
+   "elementos": 2,
+   "segundos": 0.9,
+   "de_pasada_utc": "2026-12-09T08:30:02.206149+00:00"
+  },
+  "saih_mino_sil_resumen_niveles": {
+   "estado": "OK",
+   "bytes": 87041,
+   "comprimido": 8891,
+   "elementos": 78,
+   "segundos": 1.02,
+   "de_pasada_utc": "2026-12-09T08:30:02.206149+00:00"
+  },
+  "saih_mino_sil_situacion_embalses": {
+   "estado": "OK",
+   "bytes": 53099,
+   "comprimido": 7753,
+   "elementos": 34,
+   "segundos": 0.92,
+   "de_pasada_utc": "2026-12-09T08:30:02.206149+00:00"
+  },
+  "saih_ebro_qcent": {
+   "estado": "OK",
+   "bytes": 6071,
+   "comprimido": 6071,
+   "elementos": 5,
+   "estaciones": 6,
+   "senales": 6,
+   "desde": "24/11/2026",
+   "hasta": "09/12/2026",
+   "segundos": 7.7,
+   "de_pasada_utc": "2026-12-09T08:30:02.206149+00:00"
+  }
+ }
+}
