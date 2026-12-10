@@ -1,0 +1,97 @@
+{
+ "ejecucion_utc": "2026-12-10T08:30:02.049820+00:00",
+ "primera_ejecucion_utc": "2026-12-10T08:30:02.049820+00:00",
+ "pasadas": [
+  {
+   "utc": "2026-12-10T08:30:02.049820+00:00",
+   "confederacion": [
+    "duero",
+    "ebro",
+    "mino_sil"
+   ],
+   "ok": 8,
+   "vacio": 0,
+   "fallo": 0
+  }
+ ],
+ "confederacion": [
+  "duero",
+  "ebro",
+  "mino_sil"
+ ],
+ "peso_cubierto": 77.71,
+ "version": "v1.07",
+ "fuentes": {
+  "saih_duero_embalses_tiempo_real": {
+   "estado": "OK",
+   "bytes": 11287,
+   "comprimido": 1720,
+   "elementos": 36,
+   "segundos": 0.63,
+   "de_pasada_utc": "2026-12-10T08:30:02.049820+00:00"
+  },
+  "saih_duero_situacion_embalses": {
+   "estado": "OK",
+   "bytes": 13272,
+   "comprimido": 1816,
+   "elementos": 5,
+   "segundos": 0.84,
+   "de_pasada_utc": "2026-12-10T08:30:02.049820+00:00"
+  },
+  "saih_duero_tiempo_real_risr": {
+   "estado": "OK",
+   "bytes": 56524,
+   "comprimido": 9712,
+   "elementos": 187,
+   "segundos": 0.51,
+   "reintento": {
+    "primer_intento": "HTTP 500"
+   },
+   "de_pasada_utc": "2026-12-10T08:30:02.049820+00:00"
+  },
+  "saih_ebro_aforos_cuenca": {
+   "estado": "OK",
+   "bytes": 86675,
+   "comprimido": 7535,
+   "elementos": 5,
+   "segundos": 0.83,
+   "de_pasada_utc": "2026-12-10T08:30:02.049820+00:00"
+  },
+  "saih_ebro_volumenes_embalsados": {
+   "estado": "OK",
+   "bytes": 91531,
+   "comprimido": 9646,
+   "elementos": 2,
+   "segundos": 0.83,
+   "de_pasada_utc": "2026-12-10T08:30:02.049820+00:00"
+  },
+  "saih_mino_sil_resumen_niveles": {
+   "estado": "OK",
+   "bytes": 87094,
+   "comprimido": 8880,
+   "elementos": 78,
+   "segundos": 0.96,
+   "de_pasada_utc": "2026-12-10T08:30:02.049820+00:00"
+  },
+  "saih_mino_sil_situacion_embalses": {
+   "estado": "OK",
+   "bytes": 53278,
+   "comprimido": 7899,
+   "elementos": 34,
+   "segundos": 0.73,
+   "de_pasada_utc": "2026-12-10T08:30:02.049820+00:00"
+  },
+  "saih_ebro_qcent": {
+   "estado": "OK",
+   "bytes": 6072,
+   "comprimido": 6072,
+   "elementos": 5,
+   "estaciones": 6,
+   "senales": 6,
+   "desde": "25/11/2026",
+   "hasta": "10/12/2026",
+   "segundos": 7.71,
+   "de_pasada_utc": "2026-12-10T08:30:02.049820+00:00"
+  }
+ }
+}
