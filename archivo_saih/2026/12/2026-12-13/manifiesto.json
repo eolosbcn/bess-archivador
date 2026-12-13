@@ -1,0 +1,88 @@
+{
+ "ejecucion_utc": "2026-12-13T08:30:02.437573+00:00",
+ "primera_ejecucion_utc": "2026-12-13T08:30:02.437573+00:00",
+ "pasadas": [
+  {
+   "utc": "2026-12-13T08:30:02.437573+00:00",
+   "confederacion": [
+    "duero",
+    "ebro",
+    "mino_sil"
+   ],
+   "ok": 6,
+   "vacio": 0,
+   "fallo": 2
+  }
+ ],
+ "confederacion": [
+  "duero",
+  "ebro",
+  "mino_sil"
+ ],
+ "peso_cubierto": 77.71,
+ "version": "v1.07",
+ "fuentes": {
+  "saih_duero_embalses_tiempo_real": {
+   "estado": "OK",
+   "bytes": 11283,
+   "comprimido": 1717,
+   "elementos": 36,
+   "segundos": 0.65,
+   "de_pasada_utc": "2026-12-13T08:30:02.437573+00:00"
+  },
+  "saih_duero_situacion_embalses": {
+   "estado": "OK",
+   "bytes": 13279,
+   "comprimido": 1815,
+   "elementos": 5,
+   "segundos": 0.54,
+   "de_pasada_utc": "2026-12-13T08:30:02.437573+00:00"
+  },
+  "saih_duero_tiempo_real_risr": {
+   "estado": "OK",
+   "bytes": 56511,
+   "comprimido": 9726,
+   "elementos": 187,
+   "segundos": 0.52,
+   "de_pasada_utc": "2026-12-13T08:30:02.437573+00:00"
+  },
+  "saih_ebro_aforos_cuenca": {
+   "estado": "OK",
+   "bytes": 86658,
+   "comprimido": 7693,
+   "elementos": 5,
+   "segundos": 0.88,
+   "de_pasada_utc": "2026-12-13T08:30:02.437573+00:00"
+  },
+  "saih_ebro_volumenes_embalsados": {
+   "estado": "OK",
+   "bytes": 91677,
+   "comprimido": 9859,
+   "elementos": 2,
+   "segundos": 0.83,
+   "de_pasada_utc": "2026-12-13T08:30:02.437573+00:00"
+  },
+  "saih_mino_sil_resumen_niveles": {
+   "estado": "FALLO",
+   "detalle": "ReadTimeout",
+   "de_pasada_utc": "2026-12-13T08:30:02.437573+00:00"
+  },
+  "saih_mino_sil_situacion_embalses": {
+   "estado": "FALLO",
+   "detalle": "ReadTimeout",
+   "de_pasada_utc": "2026-12-13T08:30:02.437573+00:00"
+  },
+  "saih_ebro_qcent": {
+   "estado": "OK",
+   "bytes": 6040,
+   "comprimido": 6040,
+   "elementos": 5,
+   "estaciones": 6,
+   "senales": 6,
+   "desde": "28/11/2026",
+   "hasta": "13/12/2026",
+   "segundos": 7.54,
+   "de_pasada_utc": "2026-12-13T08:30:02.437573+00:00"
+  }
+ }
+}
