@@ -1,5 +1,5 @@
 {
-  "ruta": "archivo/2026/12/2026-12-14/1751",
+  "ruta": "archivo/2026/12/2026-12-14/2051",
   "fuentes": {
     "esios_600_precio_spot": {
       "estado": "OK",
@@ -19,22 +19,22 @@
       "estado": "OK",
       "detalle": "2026-12-05 a 2026-12-23",
       "filas": 1728,
-      "values_updated_at": "2026-12-14T17:39:54.000+01:00",
-      "hash": "5532894916ce8ceb"
+      "values_updated_at": "2026-12-14T20:40:00.000+01:00",
+      "hash": "2b113985109b8025"
     },
     "esios_542_prev_solar_fv": {
       "estado": "OK",
       "detalle": "2026-12-05 a 2026-12-23",
       "filas": 1728,
-      "values_updated_at": "2026-12-14T17:41:12.000+01:00",
-      "hash": "3bfdb4e98a35c558"
+      "values_updated_at": "2026-12-14T20:41:09.000+01:00",
+      "hash": "842a8f6e68f9f1cf"
     },
     "esios_543_prev_solar_termica": {
       "estado": "OK",
       "detalle": "2026-12-05 a 2026-12-23",
       "filas": 1728,
-      "values_updated_at": "2026-12-14T17:41:09.000+01:00",
-      "hash": "47e177ed17b6d7a9"
+      "values_updated_at": "2026-12-14T20:41:19.000+01:00",
+      "hash": "0a6feb5d02dc6e95"
     },
     "esios_catalogo": {
       "estado": "OK",
@@ -70,33 +70,33 @@
     },
     "esios_seguimiento_programas": {
       "estado": "OK",
-      "detalle": "19 indicadores (19 con datos), 26037 filas acumuladas · P48 FV hasta 2026-12-14T23:45 (publicado 2026-12-14T16:15:11)",
+      "detalle": "19 indicadores (19 con datos), 26056 filas acumuladas · P48 FV hasta 2026-12-14T23:45 (publicado 2026-12-14T20:25:42)",
       "filas": 19
     },
     "esios_previsiones": {
       "estado": "OK",
-      "detalle": "118 con datos, 23 vacíos, 2 fallidos (176 KB, 102s)",
-      "filas": 29994,
+      "detalle": "118 con datos, 23 vacíos, 2 fallidos (178 KB, 130s)",
+      "filas": 30291,
       "indicadores_ok": 118,
       "indicadores_vacios": 23,
       "indicadores_fallidos": 2,
-      "kb_comprimido": 176.1,
-      "segundos": 102,
+      "kb_comprimido": 178.0,
+      "segundos": 130,
       "cortado_en": null,
-      "fraccion_presupuesto": 0.061,
+      "fraccion_presupuesto": 0.077,
       "pedidos": 143
     },
     "entsoe_A65_prev_demanda_es": {
       "estado": "OK",
       "detalle": "hasta 2026-12-15 22:45:00+00:00",
       "filas": 956,
-      "hash": "0fd69a49a1292bb8"
+      "hash": "b9f522450e8df665"
     },
     "entsoe_A69_prev_renovable_es": {
       "estado": "OK",
-      "detalle": "hasta 2026-12-14 22:45:00+00:00",
-      "filas": 1720,
-      "hash": "0b91bd8e0433516d"
+      "detalle": "hasta 2026-12-15 22:45:00+00:00",
+      "filas": 1912,
+      "hash": "0d38833614f793e5"
     },
     "entsoe_A44_precio_francia": {
       "estado": "OK",
@@ -120,7 +120,7 @@
       "detalle": "8 de 8 ciudades, hasta 2026-12-20",
       "filas": 56,
       "elaborado": [
-        "2026-12-14T16:33:09"
+        "2026-12-14T19:09:09"
       ],
       "ciudades": [
         "a_coruna",
@@ -141,8 +141,7 @@
       "detalle": "8 ciudades, 384 horas, hasta 2026-12-16",
       "filas": 384,
       "elaborado": [
-        "2026-12-14T16:29:09",
-        "2026-12-14T16:33:09"
+        "2026-12-14T19:09:09"
       ]
     },
     "aemet_prediccion_periodos": {
@@ -152,12 +151,12 @@
     },
     "aemet_radiacion_observada": {
       "estado": "OMITIDA",
-      "detalle": "la última buena fue hace 6.0 h (mínimo 20 h: una vez al día)",
+      "detalle": "la última buena fue hace 9.0 h (mínimo 20 h: una vez al día)",
       "filas": null
     },
     "aemet_climatologico_diario": {
       "estado": "OMITIDA",
-      "detalle": "la última buena fue hace 12.0 h (mínimo 20 h: una vez al día)",
+      "detalle": "la última buena fue hace 15.0 h (mínimo 20 h: una vez al día)",
       "filas": null
     },
     "mibgas_gdaes": {
@@ -168,21 +167,21 @@
     "mibgas_curva": {
       "estado": "OK",
       "detalle": "32 productos, hasta 2026-12-14",
-      "filas": 357
+      "filas": 368
     },
     "sendeco2_eua": {
       "estado": "OK",
-      "detalle": "EUA 82.04 EUR/t, cierre del 2026-12-11",
+      "detalle": "EUA 80.28 EUR/t, cierre del 2026-12-14",
       "filas": 1
     }
   },
   "version": "v3.19",
-  "ejecucion_madrid": "2026-12-14T17:51:00+01:00",
-  "ejecucion_utc": "2026-12-14T16:51:00+00:00",
+  "ejecucion_madrid": "2026-12-14T20:51:07+01:00",
+  "ejecucion_utc": "2026-12-14T19:51:07+00:00",
   "fecha": "2026-12-14",
   "dia_objetivo": "2026-12-15",
   "disparo": "workflow_dispatch",
-  "run_id": "49339992641",
+  "run_id": "49377430157",
   "modo": "ligero",
   "resumen": {
     "ok": 20,
@@ -190,6 +189,6 @@
     "fallo": 0,
     "omitida": 2,
     "parcial": 0,
-    "kb_total": 385.2
+    "kb_total": 388.0
   }
 }
