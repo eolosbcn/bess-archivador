@@ -1,5 +1,5 @@
 {
-  "ruta": "archivo/2026/12/2026-12-15/0251",
+  "ruta": "archivo/2026/12/2026-12-15/0550",
   "fuentes": {
     "esios_600_precio_spot": {
       "estado": "OK",
@@ -19,43 +19,45 @@
       "estado": "OK",
       "detalle": "2026-12-06 a 2026-12-24",
       "filas": 1728,
-      "values_updated_at": "2026-12-15T02:39:50.000+01:00",
-      "hash": "a3111ca732307f19"
+      "values_updated_at": "2026-12-15T05:39:55.000+01:00",
+      "hash": "d861282bf3281f86"
     },
     "esios_542_prev_solar_fv": {
       "estado": "OK",
       "detalle": "2026-12-06 a 2026-12-24",
       "filas": 1728,
-      "values_updated_at": "2026-12-15T02:41:20.000+01:00",
-      "hash": "1bfc5aa41029e284"
+      "values_updated_at": "2026-12-15T05:41:14.000+01:00",
+      "hash": "b8965c8cfd6677ab"
     },
     "esios_543_prev_solar_termica": {
       "estado": "OK",
       "detalle": "2026-12-06 a 2026-12-24",
       "filas": 1728,
-      "values_updated_at": "2026-12-15T02:41:20.000+01:00",
-      "hash": "0a4a4cae0faf29d2"
+      "values_updated_at": "2026-12-15T05:41:14.000+01:00",
+      "hash": "b0d2d0f401955ec8"
     },
     "esios_catalogo": {
       "estado": "OK",
-      "detalle": "[completo] 1617 a archivar (prevision: 124/124 · capacidad: 70/70 · programa: 1423/1423)",
+      "detalle": "[ligero] 143 a archivar (prevision: 124/124 · capacidad: omitido · programa: omitido)",
       "filas": null,
-      "modo": "completo",
+      "modo": "ligero",
       "por_grupo": {
         "prevision": {
           "encontrados": 124,
           "archivados": 124
         },
         "capacidad": {
-          "encontrados": 70,
-          "archivados": 70
+          "encontrados": null,
+          "archivados": 0,
+          "omitido": true
         },
         "programa": {
-          "encontrados": 1423,
-          "archivados": 1423
+          "encontrados": null,
+          "archivados": 0,
+          "omitido": true
         }
       },
-      "total_archivados": 1617
+      "total_archivados": 143
     },
     "esios_catalogo_fichero": {
       "estado": "OK",
@@ -68,38 +70,27 @@
     },
     "esios_seguimiento_programas": {
       "estado": "OK",
-      "detalle": "28 indicadores (19 con datos), 26103 filas acumuladas · P48 FV hasta 2026-12-15T23:45 (publicado 2026-12-15T02:41:02)",
-      "filas": 28
+      "detalle": "19 indicadores (19 con datos), 26122 filas acumuladas · P48 FV hasta 2026-12-15T23:45 (publicado 2026-12-15T04:00:54)",
+      "filas": 19
     },
     "esios_previsiones": {
       "estado": "OK",
-      "detalle": "803 con datos, 803 vacíos, 11 fallidos (858 KB, 1175s)",
-      "filas": 181034,
-      "indicadores_ok": 803,
-      "indicadores_vacios": 803,
-      "indicadores_fallidos": 11,
-      "kb_comprimido": 857.6,
-      "segundos": 1175,
+      "detalle": "113 con datos, 28 vacíos, 2 fallidos (151 KB, 117s)",
+      "filas": 26233,
+      "indicadores_ok": 113,
+      "indicadores_vacios": 28,
+      "indicadores_fallidos": 2,
+      "kb_comprimido": 150.6,
+      "segundos": 117,
       "cortado_en": null,
-      "fraccion_presupuesto": 0.699,
-      "pedidos": 1617
-    },
-    "esios_capacidad_instalada": {
-      "estado": "OK",
-      "detalle": "54 con datos, 7 vacías, 9 fallidas (351s) · instalada: eólica 264 MW (2026-12) · FV 4 MW (2026-12)",
-      "filas": 5705,
-      "series_ok": 54,
-      "series_vacias": 7,
-      "series_fallidas": 9,
-      "pedidas": 70,
-      "segundos": 351,
-      "dias_atras": 400
+      "fraccion_presupuesto": 0.07,
+      "pedidos": 143
     },
     "entsoe_A65_prev_demanda_es": {
       "estado": "OK",
       "detalle": "hasta 2026-12-16 22:45:00+00:00",
       "filas": 956,
-      "hash": "8a722f49133e6706"
+      "hash": "cd85c7cf5f589464"
     },
     "entsoe_A69_prev_renovable_es": {
       "estado": "OK",
@@ -160,57 +151,13 @@
     },
     "aemet_radiacion_observada": {
       "estado": "OMITIDA",
-      "detalle": "la última buena fue hace 15.0 h (mínimo 20 h: una vez al día)",
+      "detalle": "la última buena fue hace 18.0 h (mínimo 20 h: una vez al día)",
       "filas": null
     },
     "aemet_climatologico_diario": {
-      "estado": "OK",
-      "detalle": "1643 registros · 2 días (2026-12-10..2026-12-11) · 823 estaciones · el más reciente publicado con 4 día(s)",
-      "filas": 1643,
-      "version": "observacion",
-      "ventana_dias": 5,
-      "fecha_dato_min": "2026-12-10",
-      "fecha_dato_max": "2026-12-11",
-      "fecha_captura": "2026-12-15",
-      "retraso_dias": 4,
-      "estaciones": 823,
-      "estaciones_por_dia": {
-        "2026-12-10": 821,
-        "2026-12-11": 822
-      },
-      "con_prec_por_dia": {
-        "2026-12-10": 801,
-        "2026-12-11": 794
-      },
-      "columnas": [
-        "fecha",
-        "indicativo",
-        "nombre",
-        "provincia",
-        "altitud",
-        "tmed",
-        "prec",
-        "tmin",
-        "horatmin",
-        "tmax",
-        "horatmax",
-        "dir",
-        "velmedia",
-        "racha",
-        "horaracha",
-        "hrMedia",
-        "hrMax",
-        "horaHrMax",
-        "hrMin",
-        "horaHrMin",
-        "pintMax",
-        "presMax",
-        "horaPresMax",
-        "presMin",
-        "horaPresMin",
-        "horaPIntMax",
-        "sol"
-      ]
+      "estado": "OMITIDA",
+      "detalle": "la última buena fue hace 3.0 h (mínimo 20 h: una vez al día)",
+      "filas": null
     },
     "mibgas_gdaes": {
       "estado": "OK",
@@ -229,19 +176,19 @@
     }
   },
   "version": "v3.19",
-  "ejecucion_madrid": "2026-12-15T02:51:11+01:00",
-  "ejecucion_utc": "2026-12-15T01:51:11+00:00",
+  "ejecucion_madrid": "2026-12-15T05:50:59+01:00",
+  "ejecucion_utc": "2026-12-15T04:50:59+00:00",
   "fecha": "2026-12-15",
   "dia_objetivo": "2026-12-16",
   "disparo": "workflow_dispatch",
-  "run_id": "49441683082",
-  "modo": "completo",
+  "run_id": "49466193883",
+  "modo": "ligero",
   "resumen": {
-    "ok": 22,
+    "ok": 20,
     "vacio": 0,
     "fallo": 0,
-    "omitida": 1,
+    "omitida": 2,
     "parcial": 0,
-    "kb_total": 1955.6
+    "kb_total": 347.5
   }
 }
