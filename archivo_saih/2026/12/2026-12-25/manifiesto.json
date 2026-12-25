@@ -1,5 +1,5 @@
 {
- "ejecucion_utc": "2026-12-25T13:00:01.599056+00:00",
+ "ejecucion_utc": "2026-12-25T19:00:01.504326+00:00",
  "primera_ejecucion_utc": "2026-12-25T08:30:01.488357+00:00",
  "pasadas": [
   {
@@ -23,6 +23,17 @@
    "ok": 5,
    "vacio": 0,
    "fallo": 3
+  },
+  {
+   "utc": "2026-12-25T19:00:01.504326+00:00",
+   "confederacion": [
+    "duero",
+    "ebro",
+    "mino_sil"
+   ],
+   "ok": 8,
+   "vacio": 0,
+   "fallo": 0
   }
  ],
  "confederacion": [
@@ -35,69 +46,59 @@
  "fuentes": {
   "saih_duero_embalses_tiempo_real": {
    "estado": "OK",
-   "bytes": 11258,
-   "comprimido": 1750,
+   "bytes": 11263,
+   "comprimido": 1758,
    "elementos": 36,
-   "segundos": 0.26,
-   "de_pasada_utc": "2026-12-25T13:00:01.599056+00:00"
+   "segundos": 0.27,
+   "de_pasada_utc": "2026-12-25T19:00:01.504326+00:00"
   },
   "saih_duero_situacion_embalses": {
    "estado": "OK",
    "bytes": 13288,
    "comprimido": 1856,
    "elementos": 5,
-   "segundos": 0.23,
-   "de_pasada_utc": "2026-12-25T13:00:01.599056+00:00"
+   "segundos": 0.25,
+   "de_pasada_utc": "2026-12-25T19:00:01.504326+00:00"
   },
   "saih_duero_tiempo_real_risr": {
    "estado": "OK",
-   "bytes": 56530,
-   "comprimido": 9864,
+   "bytes": 56522,
+   "comprimido": 9862,
    "elementos": 187,
-   "segundos": 0.24,
-   "de_pasada_utc": "2026-12-25T13:00:01.599056+00:00"
+   "segundos": 0.3,
+   "de_pasada_utc": "2026-12-25T19:00:01.504326+00:00"
   },
   "saih_ebro_aforos_cuenca": {
    "estado": "OK",
-   "bytes": 86671,
-   "comprimido": 7602,
+   "bytes": 86701,
+   "comprimido": 7635,
    "elementos": 5,
-   "segundos": 0.35,
-   "de_pasada_utc": "2026-12-25T08:30:01.488357+00:00",
-   "ultima_pasada": {
-    "utc": "2026-12-25T13:00:01.599056+00:00",
-    "estado": "FALLO",
-    "detalle": "HTTP 502"
-   }
+   "segundos": 0.51,
+   "de_pasada_utc": "2026-12-25T19:00:01.504326+00:00"
   },
   "saih_ebro_volumenes_embalsados": {
    "estado": "OK",
-   "bytes": 91626,
-   "comprimido": 9861,
+   "bytes": 91674,
+   "comprimido": 9905,
    "elementos": 2,
    "segundos": 0.61,
-   "de_pasada_utc": "2026-12-25T08:30:01.488357+00:00",
-   "ultima_pasada": {
-    "utc": "2026-12-25T13:00:01.599056+00:00",
-    "estado": "FALLO",
-    "detalle": "HTTP 502"
-   }
+   "de_pasada_utc": "2026-12-25T19:00:01.504326+00:00"
   },
   "saih_mino_sil_resumen_niveles": {
    "estado": "OK",
-   "bytes": 86938,
-   "comprimido": 8883,
+   "bytes": 87409,
+   "comprimido": 8903,
    "elementos": 78,
-   "segundos": 0.63,
-   "de_pasada_utc": "2026-12-25T13:00:01.599056+00:00"
+   "segundos": 0.72,
+   "de_pasada_utc": "2026-12-25T19:00:01.504326+00:00"
   },
   "saih_mino_sil_situacion_embalses": {
    "estado": "OK",
-   "bytes": 53196,
-   "comprimido": 7763,
+   "bytes": 53200,
+   "comprimido": 7762,
    "elementos": 34,
-   "segundos": 0.63,
-   "de_pasada_utc": "2026-12-25T13:00:01.599056+00:00"
+   "segundos": 0.61,
+   "de_pasada_utc": "2026-12-25T19:00:01.504326+00:00"
   },
   "saih_ebro_qcent": {
    "estado": "OK",
@@ -108,13 +109,8 @@
    "senales": 6,
    "desde": "10/12/2026",
    "hasta": "25/12/2026",
-   "segundos": 6.75,
-   "de_pasada_utc": "2026-12-25T08:30:01.488357+00:00",
-   "ultima_pasada": {
-    "utc": "2026-12-25T13:00:01.599056+00:00",
-    "estado": "FALLO",
-    "detalle": "HTTP 502"
-   }
+   "segundos": 6.78,
+   "de_pasada_utc": "2026-12-25T19:00:01.504326+00:00"
   }
  }
 }
