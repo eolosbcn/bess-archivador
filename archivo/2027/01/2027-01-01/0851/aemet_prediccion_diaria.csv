@@ -1,0 +1,15 @@
+ciudad,municipio,fecha_prevista,elaborado,tmax,tmin,hr_max,hr_min,sens_max,sens_min,uv_max,viento_velocidad,viento_direccion,racha_max,estado_cielo,estado_cielo_desc,prob_precipitacion
+zaragoza,50297,2027-01-01,2027-01-01T07:49:08,13,3,85,50,12,1,1.0,35,O,50,44,Nuboso con lluvia escasa,60
+zaragoza,50297,2027-01-02,2027-01-01T07:49:08,15,6,85,60,15,5,1.0,10,O,,26,Cubierto con lluvia,100
+zaragoza,50297,2027-01-03,2027-01-01T07:49:08,11,5,100,50,11,5,1.0,20,NO,45,45,Muy nuboso con lluvia escasa,80
+zaragoza,50297,2027-01-04,2027-01-01T07:49:08,13,6,100,65,13,6,1.0,25,NO,50,44,Nuboso con lluvia escasa,50
+zaragoza,50297,2027-01-05,2027-01-01T07:49:08,17,7,100,80,17,7,1.0,15,NO,,15,Muy nuboso,15
+zaragoza,50297,2027-01-06,2027-01-01T07:49:08,15,7,90,70,15,7,,15,O,,12,Poco nuboso,0
+zaragoza,50297,2027-01-07,2027-01-01T07:49:08,15,5,85,55,15,5,,10,O,,12,Poco nuboso,5
+a_coruna,15030,2027-01-01,2027-01-01T07:07:08,15,11,90,75,15,11,1.0,30,O,45,26,Cubierto con lluvia,100
+a_coruna,15030,2027-01-02,2027-01-01T07:07:08,15,11,100,75,15,11,1.0,15,N,,26,Cubierto con lluvia,100
+a_coruna,15030,2027-01-03,2027-01-01T07:07:08,16,10,100,75,16,10,1.0,15,S,,26,Cubierto con lluvia,100
+a_coruna,15030,2027-01-04,2027-01-01T07:07:08,16,13,100,80,16,13,1.0,15,O,,25,Muy nuboso con lluvia,70
+a_coruna,15030,2027-01-05,2027-01-01T07:07:08,17,10,100,80,17,10,1.0,10,O,,25,Muy nuboso con lluvia,90
+a_coruna,15030,2027-01-06,2027-01-01T07:07:08,16,10,90,75,16,10,,10,S,,45,Muy nuboso con lluvia escasa,75
+a_coruna,15030,2027-01-07,2027-01-01T07:07:08,17,13,100,80,17,13,,15,SO,,46,Cubierto con lluvia escasa,80
