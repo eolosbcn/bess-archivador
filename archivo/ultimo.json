@@ -1,5 +1,5 @@
 {
-  "ruta": "archivo/2027/01/2027-01-01/0251",
+  "ruta": "archivo/2027/01/2027-01-01/0551",
   "fuentes": {
     "esios_600_precio_spot": {
       "estado": "OK",
@@ -19,43 +19,45 @@
       "estado": "OK",
       "detalle": "2026-12-23 a 2027-01-10",
       "filas": 1728,
-      "values_updated_at": "2027-01-01T02:46:03.000+01:00",
-      "hash": "c6747352ef5c07ce"
+      "values_updated_at": "2027-01-01T05:43:54.000+01:00",
+      "hash": "858e6ff5d3dcd8e2"
     },
     "esios_542_prev_solar_fv": {
       "estado": "OK",
       "detalle": "2026-12-23 a 2027-01-10",
       "filas": 1728,
-      "values_updated_at": "2027-01-01T02:42:24.000+01:00",
-      "hash": "0cf4fea94b29f835"
+      "values_updated_at": "2027-01-01T05:41:11.000+01:00",
+      "hash": "a79a35efd683047b"
     },
     "esios_543_prev_solar_termica": {
       "estado": "OK",
       "detalle": "2026-12-23 a 2027-01-10",
       "filas": 1728,
-      "values_updated_at": "2027-01-01T02:42:24.000+01:00",
-      "hash": "b2db634c08a2ff5a"
+      "values_updated_at": "2027-01-01T05:41:08.000+01:00",
+      "hash": "e13fcc4a8be4e20d"
     },
     "esios_catalogo": {
       "estado": "OK",
-      "detalle": "[completo] 1618 a archivar (prevision: 124/124 · capacidad: 70/70 · programa: 1424/1424)",
+      "detalle": "[ligero] 143 a archivar (prevision: 124/124 · capacidad: omitido · programa: omitido)",
       "filas": null,
-      "modo": "completo",
+      "modo": "ligero",
       "por_grupo": {
         "prevision": {
           "encontrados": 124,
           "archivados": 124
         },
         "capacidad": {
-          "encontrados": 70,
-          "archivados": 70
+          "encontrados": null,
+          "archivados": 0,
+          "omitido": true
         },
         "programa": {
-          "encontrados": 1424,
-          "archivados": 1424
+          "encontrados": null,
+          "archivados": 0,
+          "omitido": true
         }
       },
-      "total_archivados": 1618
+      "total_archivados": 143
     },
     "esios_catalogo_fichero": {
       "estado": "OK",
@@ -68,38 +70,27 @@
     },
     "esios_seguimiento_programas": {
       "estado": "OK",
-      "detalle": "28 indicadores (19 con datos), 29144 filas acumuladas · P48 FV hasta 2027-01-01T23:45 (publicado 2027-01-01T02:39:33)",
-      "filas": 28
+      "detalle": "19 indicadores (19 con datos), 29163 filas acumuladas · P48 FV hasta 2027-01-01T23:45 (publicado 2027-01-01T05:40:54)",
+      "filas": 19
     },
     "esios_previsiones": {
-      "estado": "PARCIAL",
-      "detalle": "825 con datos, 775 vacíos, 18 fallidos (800 KB, 1436s, PRESUPUESTO AL 85 % de 28 min)",
-      "filas": 166950,
-      "indicadores_ok": 825,
-      "indicadores_vacios": 775,
-      "indicadores_fallidos": 18,
-      "kb_comprimido": 800.1,
-      "segundos": 1436,
-      "cortado_en": null,
-      "fraccion_presupuesto": 0.855,
-      "pedidos": 1618
-    },
-    "esios_capacidad_instalada": {
       "estado": "OK",
-      "detalle": "54 con datos, 7 vacías, 9 fallidas (389s) · instalada: eólica 264 MW (2027-01) · FV 4 MW (2027-01)",
-      "filas": 6131,
-      "series_ok": 54,
-      "series_vacias": 7,
-      "series_fallidas": 9,
-      "pedidas": 70,
-      "segundos": 389,
-      "dias_atras": 400
+      "detalle": "115 con datos, 26 vacíos, 2 fallidos (149 KB, 110s)",
+      "filas": 25821,
+      "indicadores_ok": 115,
+      "indicadores_vacios": 26,
+      "indicadores_fallidos": 2,
+      "kb_comprimido": 149.5,
+      "segundos": 110,
+      "cortado_en": null,
+      "fraccion_presupuesto": 0.065,
+      "pedidos": 143
     },
     "entsoe_A65_prev_demanda_es": {
       "estado": "OK",
       "detalle": "hasta 2027-01-02 22:45:00+00:00",
       "filas": 956,
-      "hash": "2c1ca71ff8d25a9f"
+      "hash": "1706dc2f405f4ee5"
     },
     "entsoe_A69_prev_renovable_es": {
       "estado": "OK",
@@ -126,17 +117,16 @@
     },
     "aemet_prediccion_diaria": {
       "estado": "PARCIAL",
-      "detalle": "1 de 8 ciudades, hasta 2027-01-06 · fallan barcelona: estado=404; valencia: HTTP 502; sevilla: HTTP 502; bilbao: HTTP 502; zaragoza: HTTP 502; a_coruna: HTTP 502; mataro: HTTP 502",
+      "detalle": "1 de 8 ciudades, hasta 2027-01-06 · fallan madrid: HTTP 502; barcelona: HTTP 502; valencia: HTTP 502; sevilla: HTTP 502; bilbao: HTTP 502; zaragoza: HTTP 502; mataro: KeyError: 0",
       "filas": 7,
       "elaborado": [
         "2026-12-31T21:03:09"
       ],
       "ciudades": [
-        "madrid"
+        "a_coruna"
       ],
       "franja_critica": false,
       "ciudades_caidas": [
-        "a_coruna",
         "barcelona",
         "bilbao",
         "madrid",
@@ -148,28 +138,31 @@
       "reintento_diferido": "sin reintento: fuera de la franja crítica"
     },
     "aemet_prediccion_horaria": {
-      "estado": "FALLO",
-      "detalle": "ninguna ciudad devolvió datos: madrid: estado=404; barcelona: estado=404; valencia: HTTP 502; sevilla: HTTP 502; bilbao: HTTP 502; zaragoza: HTTP 504; a_coruna: HTTP 502; mataro: HTTP 502",
-      "filas": null
+      "estado": "PARCIAL",
+      "detalle": "1 ciudades, 48 horas, hasta 2027-01-02 · fallan madrid: HTTP 502; barcelona: HTTP 502; valencia: HTTP 502; sevilla: HTTP 502; bilbao: HTTP 504; zaragoza: HTTP 504; mataro: KeyError: 0",
+      "filas": 48,
+      "elaborado": [
+        "2026-12-31T21:03:09"
+      ]
     },
     "aemet_prediccion_periodos": {
       "estado": "OK",
-      "detalle": "5 variables por tramos",
-      "filas": 115
+      "detalle": "7 variables por tramos",
+      "filas": 139
     },
     "aemet_radiacion_observada": {
       "estado": "FALLO",
-      "detalle": "HTTP 502 en el paso 1",
+      "detalle": "HTTP 504 en el paso 1",
       "filas": null
     },
     "aemet_climatologico_diario": {
       "estado": "FALLO",
-      "detalle": "HTTP 502 en el paso 1",
+      "detalle": "HTTP 504 en el paso 1",
       "filas": null
     },
     "mibgas": {
       "estado": "FALLO",
-      "detalle": "HTTP 404, 34378 bytes (no parece un XLSX)",
+      "detalle": "HTTP 404, 34372 bytes (no parece un XLSX)",
       "filas": null,
       "tipo_contenido": "text/html; charset=UTF-8",
       "muestra_respuesta": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-170131159-1\" type=\"text/plain\" id=\"cookies_ga_google_analytics_tracking_file\" data-cookieconsent=\"analytics\"></script>\n<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag(\"js\", new Date());gtag(\"set\", \"devel"
@@ -181,19 +174,19 @@
     }
   },
   "version": "v3.19",
-  "ejecucion_madrid": "2027-01-01T02:51:14+01:00",
-  "ejecucion_utc": "2027-01-01T01:51:14+00:00",
+  "ejecucion_madrid": "2027-01-01T05:51:04+01:00",
+  "ejecucion_utc": "2027-01-01T04:51:04+00:00",
   "fecha": "2027-01-01",
   "dia_objetivo": "2027-01-02",
   "disparo": "workflow_dispatch",
-  "run_id": "53071755094",
-  "modo": "completo",
+  "run_id": "53090731101",
+  "modo": "ligero",
   "resumen": {
     "ok": 15,
     "vacio": 0,
-    "fallo": 5,
+    "fallo": 4,
     "omitida": 0,
     "parcial": 2,
-    "kb_total": 1855.5
+    "kb_total": 326.6
   }
 }
