@@ -1,0 +1,8 @@
+ciudad,municipio,fecha_prevista,elaborado,tmax,tmin,hr_max,hr_min,sens_max,sens_min,uv_max,viento_velocidad,viento_direccion,racha_max,estado_cielo,estado_cielo_desc,prob_precipitacion
+madrid,28079,2026-12-31,2026-12-31T21:03:09,10,4,75,50,10,5,1.0,0,,,,,0
+madrid,28079,2027-01-01,2026-12-31T21:03:09,10,4,90,55,7,-2,1.0,20,O,,12,Poco nuboso,0
+madrid,28079,2027-01-02,2026-12-31T21:03:09,11,6,100,80,12,7,1.0,30,O,55,26,Cubierto con lluvia,100
+madrid,28079,2027-01-03,2026-12-31T21:03:09,10,5,95,50,10,5,1.0,10,O,,44,Nuboso con lluvia escasa,65
+madrid,28079,2027-01-04,2026-12-31T21:03:09,12,5,95,70,12,5,1.0,5,N,,45,Muy nuboso con lluvia escasa,50
+madrid,28079,2027-01-05,2026-12-31T21:03:09,13,3,75,55,13,3,,0,C,,12,Poco nuboso,0
+madrid,28079,2027-01-06,2026-12-31T21:03:09,12,3,95,65,12,3,,0,C,,15,Muy nuboso,0

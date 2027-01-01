@@ -1,0 +1,198 @@
+{
+  "fuentes": {
+    "esios_600_precio_spot": {
+      "estado": "OK",
+      "detalle": "2026-12-23 a 2027-01-01",
+      "filas": 864,
+      "values_updated_at": "2026-12-31T15:13:00.000+01:00",
+      "hash": "99b1795c6ec9b865"
+    },
+    "esios_602_energia_casada_diario": {
+      "estado": "OK",
+      "detalle": "2026-12-23 a 2027-01-01",
+      "filas": 855,
+      "values_updated_at": "2026-12-31T15:11:53.000+01:00",
+      "hash": "b56fbdd613321088"
+    },
+    "esios_541_prev_eolica": {
+      "estado": "OK",
+      "detalle": "2026-12-23 a 2027-01-10",
+      "filas": 1728,
+      "values_updated_at": "2027-01-01T02:46:03.000+01:00",
+      "hash": "c6747352ef5c07ce"
+    },
+    "esios_542_prev_solar_fv": {
+      "estado": "OK",
+      "detalle": "2026-12-23 a 2027-01-10",
+      "filas": 1728,
+      "values_updated_at": "2027-01-01T02:42:24.000+01:00",
+      "hash": "0cf4fea94b29f835"
+    },
+    "esios_543_prev_solar_termica": {
+      "estado": "OK",
+      "detalle": "2026-12-23 a 2027-01-10",
+      "filas": 1728,
+      "values_updated_at": "2027-01-01T02:42:24.000+01:00",
+      "hash": "b2db634c08a2ff5a"
+    },
+    "esios_catalogo": {
+      "estado": "OK",
+      "detalle": "[completo] 1618 a archivar (prevision: 124/124 · capacidad: 70/70 · programa: 1424/1424)",
+      "filas": null,
+      "modo": "completo",
+      "por_grupo": {
+        "prevision": {
+          "encontrados": 124,
+          "archivados": 124
+        },
+        "capacidad": {
+          "encontrados": 70,
+          "archivados": 70
+        },
+        "programa": {
+          "encontrados": 1424,
+          "archivados": 1424
+        }
+      },
+      "total_archivados": 1618
+    },
+    "esios_catalogo_fichero": {
+      "estado": "OK",
+      "detalle": "1622 indicadores en archivo/catalogo.csv · 0 altas, 19 modificados, REESCRITO",
+      "filas": null,
+      "total": 1622,
+      "altas": 0,
+      "cambios": 19,
+      "reescrito": true
+    },
+    "esios_seguimiento_programas": {
+      "estado": "OK",
+      "detalle": "28 indicadores (19 con datos), 29144 filas acumuladas · P48 FV hasta 2027-01-01T23:45 (publicado 2027-01-01T02:39:33)",
+      "filas": 28
+    },
+    "esios_previsiones": {
+      "estado": "PARCIAL",
+      "detalle": "825 con datos, 775 vacíos, 18 fallidos (800 KB, 1436s, PRESUPUESTO AL 85 % de 28 min)",
+      "filas": 166950,
+      "indicadores_ok": 825,
+      "indicadores_vacios": 775,
+      "indicadores_fallidos": 18,
+      "kb_comprimido": 800.1,
+      "segundos": 1436,
+      "cortado_en": null,
+      "fraccion_presupuesto": 0.855,
+      "pedidos": 1618
+    },
+    "esios_capacidad_instalada": {
+      "estado": "OK",
+      "detalle": "54 con datos, 7 vacías, 9 fallidas (389s) · instalada: eólica 264 MW (2027-01) · FV 4 MW (2027-01)",
+      "filas": 6131,
+      "series_ok": 54,
+      "series_vacias": 7,
+      "series_fallidas": 9,
+      "pedidas": 70,
+      "segundos": 389,
+      "dias_atras": 400
+    },
+    "entsoe_A65_prev_demanda_es": {
+      "estado": "OK",
+      "detalle": "hasta 2027-01-02 22:45:00+00:00",
+      "filas": 956,
+      "hash": "2c1ca71ff8d25a9f"
+    },
+    "entsoe_A69_prev_renovable_es": {
+      "estado": "OK",
+      "detalle": "hasta 2027-01-01 22:45:00+00:00",
+      "filas": 1718,
+      "hash": "21bae22664170fe4"
+    },
+    "entsoe_A44_precio_francia": {
+      "estado": "OK",
+      "detalle": "hasta 2027-01-01 22:45:00+00:00",
+      "filas": 864,
+      "hash": "368bdff13d2b190b"
+    },
+    "entsoe_A44_precio_es": {
+      "estado": "OK",
+      "detalle": "hasta 2027-01-01 22:45:00+00:00",
+      "filas": 864,
+      "hash": "35eae4ea19f9018d"
+    },
+    "entsoe_A72_reserva_hidraulica": {
+      "estado": "OK",
+      "detalle": "última lectura 2026-12-13 23:00:00+00:00",
+      "filas": 4
+    },
+    "aemet_prediccion_diaria": {
+      "estado": "PARCIAL",
+      "detalle": "1 de 8 ciudades, hasta 2027-01-06 · fallan barcelona: estado=404; valencia: HTTP 502; sevilla: HTTP 502; bilbao: HTTP 502; zaragoza: HTTP 502; a_coruna: HTTP 502; mataro: HTTP 502",
+      "filas": 7,
+      "elaborado": [
+        "2026-12-31T21:03:09"
+      ],
+      "ciudades": [
+        "madrid"
+      ],
+      "franja_critica": false,
+      "ciudades_caidas": [
+        "a_coruna",
+        "barcelona",
+        "bilbao",
+        "madrid",
+        "mataro",
+        "sevilla",
+        "valencia",
+        "zaragoza"
+      ],
+      "reintento_diferido": "sin reintento: fuera de la franja crítica"
+    },
+    "aemet_prediccion_horaria": {
+      "estado": "FALLO",
+      "detalle": "ninguna ciudad devolvió datos: madrid: estado=404; barcelona: estado=404; valencia: HTTP 502; sevilla: HTTP 502; bilbao: HTTP 502; zaragoza: HTTP 504; a_coruna: HTTP 502; mataro: HTTP 502",
+      "filas": null
+    },
+    "aemet_prediccion_periodos": {
+      "estado": "OK",
+      "detalle": "5 variables por tramos",
+      "filas": 115
+    },
+    "aemet_radiacion_observada": {
+      "estado": "FALLO",
+      "detalle": "HTTP 502 en el paso 1",
+      "filas": null
+    },
+    "aemet_climatologico_diario": {
+      "estado": "FALLO",
+      "detalle": "HTTP 502 en el paso 1",
+      "filas": null
+    },
+    "mibgas": {
+      "estado": "FALLO",
+      "detalle": "HTTP 404, 34378 bytes (no parece un XLSX)",
+      "filas": null,
+      "tipo_contenido": "text/html; charset=UTF-8",
+      "muestra_respuesta": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-170131159-1\" type=\"text/plain\" id=\"cookies_ga_google_analytics_tracking_file\" data-cookieconsent=\"analytics\"></script>\n<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag(\"js\", new Date());gtag(\"set\", \"devel"
+    },
+    "sendeco2_eua": {
+      "estado": "FALLO",
+      "detalle": "HTTP 500",
+      "filas": null
+    }
+  },
+  "version": "v3.19",
+  "ejecucion_madrid": "2027-01-01T02:51:14+01:00",
+  "ejecucion_utc": "2027-01-01T01:51:14+00:00",
+  "fecha": "2027-01-01",
+  "dia_objetivo": "2027-01-02",
+  "disparo": "workflow_dispatch",
+  "run_id": "53071755094",
+  "modo": "completo",
+  "resumen": {
+    "ok": 15,
+    "vacio": 0,
+    "fallo": 5,
+    "omitida": 0,
+    "parcial": 2,
+    "kb_total": 1855.5
+  }
+}
