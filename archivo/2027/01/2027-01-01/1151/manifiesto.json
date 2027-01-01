@@ -1,0 +1,195 @@
+{
+  "fuentes": {
+    "esios_600_precio_spot": {
+      "estado": "OK",
+      "detalle": "2026-12-23 a 2027-01-01",
+      "filas": 864,
+      "values_updated_at": "2026-12-31T15:13:00.000+01:00",
+      "hash": "99b1795c6ec9b865"
+    },
+    "esios_602_energia_casada_diario": {
+      "estado": "OK",
+      "detalle": "2026-12-23 a 2027-01-01",
+      "filas": 855,
+      "values_updated_at": "2026-12-31T15:11:53.000+01:00",
+      "hash": "b56fbdd613321088"
+    },
+    "esios_541_prev_eolica": {
+      "estado": "OK",
+      "detalle": "2026-12-23 a 2027-01-10",
+      "filas": 1728,
+      "values_updated_at": "2027-01-01T11:39:28.000+01:00",
+      "hash": "c64c61bef3bfbbbe"
+    },
+    "esios_542_prev_solar_fv": {
+      "estado": "OK",
+      "detalle": "2026-12-23 a 2027-01-10",
+      "filas": 1728,
+      "values_updated_at": "2027-01-01T11:41:10.000+01:00",
+      "hash": "fb040c46ac6fcaa2"
+    },
+    "esios_543_prev_solar_termica": {
+      "estado": "OK",
+      "detalle": "2026-12-23 a 2027-01-10",
+      "filas": 1728,
+      "values_updated_at": "2027-01-01T11:41:05.000+01:00",
+      "hash": "be724eb33cb49ed8"
+    },
+    "esios_catalogo": {
+      "estado": "OK",
+      "detalle": "[ligero] 143 a archivar (prevision: 124/124 · capacidad: omitido · programa: omitido)",
+      "filas": null,
+      "modo": "ligero",
+      "por_grupo": {
+        "prevision": {
+          "encontrados": 124,
+          "archivados": 124
+        },
+        "capacidad": {
+          "encontrados": null,
+          "archivados": 0,
+          "omitido": true
+        },
+        "programa": {
+          "encontrados": null,
+          "archivados": 0,
+          "omitido": true
+        }
+      },
+      "total_archivados": 143
+    },
+    "esios_catalogo_fichero": {
+      "estado": "OK",
+      "detalle": "1622 indicadores en archivo/catalogo.csv · sin cambios, no se reescribe",
+      "filas": null,
+      "total": 1622,
+      "altas": 0,
+      "cambios": 0,
+      "reescrito": false
+    },
+    "esios_seguimiento_programas": {
+      "estado": "OK",
+      "detalle": "19 indicadores (19 con datos), 29220 filas acumuladas · P48 FV hasta 2027-01-01T23:45 (publicado 2027-01-01T11:42:55)",
+      "filas": 19
+    },
+    "esios_previsiones": {
+      "estado": "OK",
+      "detalle": "116 con datos, 25 vacíos, 2 fallidos (156 KB, 104s)",
+      "filas": 26926,
+      "indicadores_ok": 116,
+      "indicadores_vacios": 25,
+      "indicadores_fallidos": 2,
+      "kb_comprimido": 156.1,
+      "segundos": 104,
+      "cortado_en": null,
+      "fraccion_presupuesto": 0.062,
+      "pedidos": 143
+    },
+    "entsoe_A65_prev_demanda_es": {
+      "estado": "OK",
+      "detalle": "hasta 2027-01-02 22:45:00+00:00",
+      "filas": 956,
+      "hash": "cb9b963bdba4724a"
+    },
+    "entsoe_A69_prev_renovable_es": {
+      "estado": "OK",
+      "detalle": "hasta 2027-01-01 22:45:00+00:00",
+      "filas": 1718,
+      "hash": "21bae22664170fe4"
+    },
+    "entsoe_A44_precio_francia": {
+      "estado": "OK",
+      "detalle": "hasta 2027-01-01 22:45:00+00:00",
+      "filas": 864,
+      "hash": "368bdff13d2b190b"
+    },
+    "entsoe_A44_precio_es": {
+      "estado": "OK",
+      "detalle": "hasta 2027-01-01 22:45:00+00:00",
+      "filas": 864,
+      "hash": "35eae4ea19f9018d"
+    },
+    "entsoe_A72_reserva_hidraulica": {
+      "estado": "OK",
+      "detalle": "última lectura 2026-12-13 23:00:00+00:00",
+      "filas": 4
+    },
+    "aemet_prediccion_diaria": {
+      "estado": "PARCIAL",
+      "detalle": "2 de 8 ciudades, hasta 2027-01-07 · fallan madrid: estado=404; barcelona: KeyError: 0; valencia: estado=404; sevilla: estado=404; bilbao: estado=404; mataro: estado=404",
+      "filas": 14,
+      "elaborado": [
+        "2027-01-01T08:57:08"
+      ],
+      "ciudades": [
+        "a_coruna",
+        "zaragoza"
+      ],
+      "franja_critica": true,
+      "ciudades_caidas": [
+        "a_coruna",
+        "barcelona",
+        "bilbao",
+        "madrid",
+        "mataro",
+        "sevilla",
+        "valencia"
+      ],
+      "reintento_diferido": "recuperadas 1 de 8: zaragoza"
+    },
+    "aemet_prediccion_horaria": {
+      "estado": "PARCIAL",
+      "detalle": "1 ciudades, 48 horas, hasta 2027-01-03 · fallan madrid: estado=404; barcelona: KeyError: 0; valencia: estado=404; sevilla: estado=404; bilbao: estado=404; a_coruna: estado=404; mataro: estado=404",
+      "filas": 48,
+      "elaborado": [
+        "2027-01-01T08:57:08"
+      ]
+    },
+    "aemet_prediccion_periodos": {
+      "estado": "OK",
+      "detalle": "7 variables por tramos",
+      "filas": 254
+    },
+    "aemet_radiacion_observada": {
+      "estado": "FALLO",
+      "detalle": "HTTP 504 en el paso 1",
+      "filas": null
+    },
+    "aemet_climatologico_diario": {
+      "estado": "FALLO",
+      "detalle": "HTTP 504 en el paso 1",
+      "filas": null
+    },
+    "mibgas_gdaes": {
+      "estado": "OK",
+      "detalle": "hasta 2027-01-01",
+      "filas": 3
+    },
+    "mibgas_curva": {
+      "estado": "OK",
+      "detalle": "5 productos, hasta 2027-01-01",
+      "filas": 5
+    },
+    "sendeco2_eua": {
+      "estado": "FALLO",
+      "detalle": "HTTP 500",
+      "filas": null
+    }
+  },
+  "version": "v3.19",
+  "ejecucion_madrid": "2027-01-01T11:51:12+01:00",
+  "ejecucion_utc": "2027-01-01T10:51:12+00:00",
+  "fecha": "2027-01-01",
+  "dia_objetivo": "2027-01-02",
+  "disparo": "workflow_dispatch",
+  "run_id": "53127992983",
+  "modo": "ligero",
+  "resumen": {
+    "ok": 17,
+    "vacio": 0,
+    "fallo": 3,
+    "omitida": 0,
+    "parcial": 2,
+    "kb_total": 335.0
+  }
+}
