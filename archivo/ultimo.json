@@ -1,40 +1,40 @@
 {
-  "ruta": "archivo/2027/01/2027-01-02/1150",
+  "ruta": "archivo/2027/01/2027-01-02/1451",
   "fuentes": {
     "esios_600_precio_spot": {
       "estado": "OK",
-      "detalle": "2026-12-24 a 2027-01-02",
-      "filas": 864,
-      "values_updated_at": "2027-01-01T15:04:34.000+01:00",
-      "hash": "6a12404ba340b454"
+      "detalle": "2026-12-24 a 2027-01-03",
+      "filas": 960,
+      "values_updated_at": "2027-01-02T14:34:45.000+01:00",
+      "hash": "c5f53ea6e06736af"
     },
     "esios_602_energia_casada_diario": {
       "estado": "OK",
-      "detalle": "2026-12-24 a 2027-01-02",
-      "filas": 855,
-      "values_updated_at": "2027-01-01T15:04:35.000+01:00",
-      "hash": "d558fce23cfcef79"
+      "detalle": "2026-12-24 a 2027-01-03",
+      "filas": 950,
+      "values_updated_at": "2027-01-02T14:33:39.000+01:00",
+      "hash": "12935c13568d8857"
     },
     "esios_541_prev_eolica": {
       "estado": "OK",
       "detalle": "2026-12-24 a 2027-01-11",
       "filas": 1728,
-      "values_updated_at": "2027-01-02T11:39:39.000+01:00",
-      "hash": "837ae27ac07bd480"
+      "values_updated_at": "2027-01-02T13:39:27.000+01:00",
+      "hash": "6e402a2930ad5460"
     },
     "esios_542_prev_solar_fv": {
       "estado": "OK",
       "detalle": "2026-12-24 a 2027-01-11",
       "filas": 1728,
-      "values_updated_at": "2027-01-02T11:41:20.000+01:00",
-      "hash": "76cfed3fb1cd7864"
+      "values_updated_at": "2027-01-02T13:40:58.000+01:00",
+      "hash": "454f86dff3611068"
     },
     "esios_543_prev_solar_termica": {
       "estado": "OK",
       "detalle": "2026-12-24 a 2027-01-11",
       "filas": 1728,
-      "values_updated_at": "2027-01-02T11:41:20.000+01:00",
-      "hash": "54d4b701833bc062"
+      "values_updated_at": "2027-01-02T13:40:53.000+01:00",
+      "hash": "d469f5975a0be2e7"
     },
     "esios_catalogo": {
       "estado": "OK",
@@ -70,27 +70,27 @@
     },
     "esios_seguimiento_programas": {
       "estado": "OK",
-      "detalle": "19 indicadores (19 con datos), 29400 filas acumuladas · P48 FV hasta 2027-01-02T23:45 (publicado 2027-01-02T11:43:02)",
+      "detalle": "19 indicadores (19 con datos), 29419 filas acumuladas · P48 FV hasta 2027-01-02T23:45 (publicado 2027-01-02T12:57:57)",
       "filas": 19
     },
     "esios_previsiones": {
       "estado": "OK",
-      "detalle": "115 con datos, 26 vacíos, 2 fallidos (155 KB, 103s)",
-      "filas": 26795,
+      "detalle": "115 con datos, 26 vacíos, 2 fallidos (160 KB, 117s)",
+      "filas": 27579,
       "indicadores_ok": 115,
       "indicadores_vacios": 26,
       "indicadores_fallidos": 2,
-      "kb_comprimido": 154.5,
-      "segundos": 103,
+      "kb_comprimido": 159.8,
+      "segundos": 117,
       "cortado_en": null,
-      "fraccion_presupuesto": 0.061,
+      "fraccion_presupuesto": 0.07,
       "pedidos": 143
     },
     "entsoe_A65_prev_demanda_es": {
       "estado": "OK",
       "detalle": "hasta 2027-01-03 22:45:00+00:00",
       "filas": 956,
-      "hash": "578efa97d07def6d"
+      "hash": "e88bc2ec6a0f6bb0"
     },
     "entsoe_A69_prev_renovable_es": {
       "estado": "OK",
@@ -100,15 +100,15 @@
     },
     "entsoe_A44_precio_francia": {
       "estado": "OK",
-      "detalle": "hasta 2027-01-02 22:45:00+00:00",
-      "filas": 864,
-      "hash": "973d542928a9e282"
+      "detalle": "hasta 2027-01-03 22:45:00+00:00",
+      "filas": 960,
+      "hash": "452442afbc0884c9"
     },
     "entsoe_A44_precio_es": {
       "estado": "OK",
-      "detalle": "hasta 2027-01-02 22:45:00+00:00",
-      "filas": 864,
-      "hash": "84f0756d30a26ead"
+      "detalle": "hasta 2027-01-03 22:45:00+00:00",
+      "filas": 960,
+      "hash": "4bad32c3284d9a22"
     },
     "entsoe_A72_reserva_hidraulica": {
       "estado": "OK",
@@ -116,11 +116,13 @@
       "filas": 4
     },
     "aemet_prediccion_diaria": {
-      "estado": "PARCIAL",
-      "detalle": "6 de 8 ciudades, hasta 2027-01-08 · fallan sevilla: HTTP 504; zaragoza: HTTP 504",
-      "filas": 42,
+      "estado": "OK",
+      "detalle": "8 de 8 ciudades, hasta 2027-01-08",
+      "filas": 56,
       "elaborado": [
-        "2027-01-02T08:53:08"
+        "2027-01-02T13:27:09",
+        "2027-01-02T13:35:10",
+        "2027-01-02T13:49:09"
       ],
       "ciudades": [
         "a_coruna",
@@ -128,32 +130,32 @@
         "bilbao",
         "madrid",
         "mataro",
-        "valencia"
-      ],
-      "franja_critica": true,
-      "ciudades_caidas": [
-        "bilbao",
         "sevilla",
+        "valencia",
         "zaragoza"
       ],
-      "reintento_diferido": "recuperadas 0 de 3: ninguna"
+      "franja_critica": false,
+      "ciudades_caidas": [],
+      "reintento_diferido": "no hizo falta"
     },
     "aemet_prediccion_horaria": {
-      "estado": "PARCIAL",
-      "detalle": "7 ciudades, 336 horas, hasta 2027-01-04 · fallan bilbao: HTTP 504",
-      "filas": 336,
+      "estado": "OK",
+      "detalle": "8 ciudades, 384 horas, hasta 2027-01-04",
+      "filas": 384,
       "elaborado": [
-        "2027-01-02T08:53:08"
+        "2027-01-02T13:27:09",
+        "2027-01-02T13:35:10",
+        "2027-01-02T13:49:09"
       ]
     },
     "aemet_prediccion_periodos": {
       "estado": "OK",
       "detalle": "7 variables por tramos",
-      "filas": 858
+      "filas": 1112
     },
     "aemet_radiacion_observada": {
       "estado": "FALLO",
-      "detalle": "HTTP 502 en el paso 1",
+      "detalle": "HTTP 504 en el paso 1",
       "filas": null
     },
     "aemet_climatologico_diario": {
@@ -178,19 +180,19 @@
     }
   },
   "version": "v3.19",
-  "ejecucion_madrid": "2027-01-02T11:50:55+01:00",
-  "ejecucion_utc": "2027-01-02T10:50:55+00:00",
+  "ejecucion_madrid": "2027-01-02T14:51:04+01:00",
+  "ejecucion_utc": "2027-01-02T13:51:04+00:00",
   "fecha": "2027-01-02",
   "dia_objetivo": "2027-01-03",
   "disparo": "workflow_dispatch",
-  "run_id": "53286987411",
+  "run_id": "53306319905",
   "modo": "ligero",
   "resumen": {
-    "ok": 17,
+    "ok": 19,
     "vacio": 0,
     "fallo": 3,
     "omitida": 0,
-    "parcial": 2,
-    "kb_total": 342.4
+    "parcial": 0,
+    "kb_total": 362.9
   }
 }
